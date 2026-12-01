@@ -31,16 +31,6 @@
       "publishedAtLabel": "2026年12月1日"
     },
     {
-      "number": 1068,
-      "title": "Ride Metrics 1.2.1 を公開しました",
-      "app": "ridemetrics",
-      "appLabel": "Ride Metrics",
-      "kind": "update",
-      "kindLabel": "アップデート",
-      "publishedAt": "2026-11-29",
-      "publishedAtLabel": "2026年11月29日"
-    },
-    {
       "number": 1041,
       "title": "Catrare Workbill 1.14.0 を公開しました",
       "app": "workbill",
