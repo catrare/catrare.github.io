@@ -1,6 +1,26 @@
 {
   "items": [
     {
+      "number": 1089,
+      "title": "Catrare Deduct 1.8.3 を公開しました",
+      "app": "deduct",
+      "appLabel": "Catrare Deduct",
+      "kind": "update",
+      "kindLabel": "アップデート",
+      "publishedAt": "2026-12-01",
+      "publishedAtLabel": "2026年12月1日"
+    },
+    {
+      "number": 1088,
+      "title": "Catrare Ledger 1.22.1 を公開しました",
+      "app": "ledger",
+      "appLabel": "Catrare Ledger",
+      "kind": "update",
+      "kindLabel": "アップデート",
+      "publishedAt": "2026-12-01",
+      "publishedAtLabel": "2026年12月1日"
+    },
+    {
       "number": 1074,
       "title": "Catrare Ledger 1.22.0 を公開しました",
       "app": "ledger",
