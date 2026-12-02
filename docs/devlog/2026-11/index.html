@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'self'" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>2026年11月の開発状況 | カトレアテック | Catrare Tech</title>
+  <meta name="description" content="カトレアテックの自社プロダクトの2026年11月の開発状況です。LEDGER のかんたん入力、WORKBILL の複数契約の注文請書と概算の請求額、Ride Metrics のライブアクティビティとウィジェットなど、主な変更と技術のトピックをまとめています。" />
+  <link rel="canonical" href="https://www.catrare-tech.jp/devlog/2026-11/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="カトレアテック" />
+  <meta property="og:title" content="2026年11月の開発状況 | カトレアテック | Catrare Tech" />
+  <meta property="og:description" content="カトレアテックの自社プロダクトの2026年11月の開発状況です。LEDGER のかんたん入力、WORKBILL の複数契約の注文請書と概算の請求額、Ride Metrics のライブアクティビティとウィジェットなど、主な変更と技術のトピックをまとめています。" />
+  <meta property="og:url" content="https://www.catrare-tech.jp/devlog/2026-11/" />
+  <meta property="og:image" content="https://www.catrare-tech.jp/assets/og/site.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="カトレアテック　システム開発と運用を、現場に合うかたちで。" />
+  <meta property="og:locale" content="ja_JP" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <script src="../../assets/home-init.js"></script>
+  <link rel="stylesheet" href="../../assets/home.css" />
+  <link rel="stylesheet" href="../../assets/devlog.css" />
+  <link rel="icon" type="image/png" href="../../assets/favicon.png" />
+  <link rel="apple-touch-icon" href="../../assets/apple-touch-icon.png" />
+</head>
+
+<body>
+  <a class="ct-skip-link" href="#main">本文へ移動</a>
+
+  <header class="ct-header" id="top">
+    <div class="ct-container ct-header-inner">
+      <a href="../../" class="ct-brand">
+        <img src="../../assets/favicon.png" alt="" width="40" height="40" />
+        <span class="ct-brand-text">
+          <span>カトレアテック</span>
+          <span>Catrare Tech</span>
+        </span>
+      </a>
+
+      <button class="ct-nav-toggle" type="button" aria-controls="ct-nav" aria-expanded="false">
+        <span class="ct-nav-toggle-icon" aria-hidden="true"></span>
+        メニュー
+      </button>
+
+      <nav class="ct-nav" id="ct-nav" aria-label="メイン">
+        <a href="../../#services">サービス</a>
+        <a href="../../works/">担当実績</a>
+        <a href="../../#about">プロフィール</a>
+        <a href="../../#products">プロダクト</a>
+        <a class="ct-nav-cta" href="../../#contact">お問い合わせ</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="ct-page-hero">
+      <div class="ct-container">
+        <p class="ct-breadcrumb"><a href="../../">トップ</a> ／ <a href="../">開発状況</a> ／ 2026年11月</p>
+        <h1>2026年11月の開発状況</h1>
+        <p class="ct-page-lead">自社プロダクトの、この1か月の主な変更と技術のトピックです。今月は LEDGER によくあるお金の動きを選ぶだけで登録できる「かんたん入力」を加え、iPhoneアプリの Ride Metrics はロック画面・Dynamic Island の表示とウィジェットに対応しました。</p>
+        <p class="ct-works-note">2026年11月30日時点の内容です。</p>
+      </div>
+    </section>
+
+    <section class="ct-section ct-works-page">
+      <div class="ct-container">
+        <div class="ct-works">
+          <article class="ct-work" id="ledger">
+            <p class="ct-work-label">Webアプリ・公開中</p>
+            <h2>LEDGER（帳簿システム）</h2>
+            <p class="ct-work-period">11月に公開した版：1.20.0 〜 1.22.0（3回）</p>
+            <dl class="ct-work-facts">
+              <div>
+                <dt>今月の主な変更</dt>
+                <dd>
+                  <ul>
+                    <li><strong>かんたん入力</strong>：預金利息の入金、生活費の個人口座への振込、個人のお金の事業用口座への入金、事業用口座どうしの移動など、よくあるお金の動きを「やりたいこと」のカードから選ぶだけで登録できる画面を追加しました。借方・貸方は入力せず、作られる仕訳はふだんの言葉の1行と、折りたたみの表で確かめられます。登録後も画面に残り、続けて入力できます</li>
+                    <li><strong>事業用カードでの個人の買い物</strong>：事業用のクレジットカードで個人の買い物をしたときも、かんたん入力から登録できるようにしました。仕訳は「事業主貸 ／ 未払金」で、カードの引落の消込とつながります</li>
+                    <li><strong>勘定科目の並び</strong>：取引の登録と一覧の絞り込みで、直近12か月によく使った勘定科目を「よく使う科目」として先頭に並べるようにしました</li>
+                    <li><strong>インボイス登録の翌年・翌々年の判定</strong>：インボイス発行事業者に登録した年の途中が基準期間・特定期間に当たる年について、登録日の前日まで免税事業者だった場合は、その期間の課税売上高を、登録日の前日までは税込、登録日以後は税抜にして合算するようにしました（国税庁の Q&amp;A に沿った扱い）。登録前から課税事業者だった場合は、画面の切り替えで期間全体を税抜で集計できます。どちらに当たるかはシステムでは判定せず、利用者が選びます（選択は保存しません）。納付税額の試算の画面に、税込・税抜の内訳と登録日を出します</li>
+                  </ul>
+                </dd>
+              </div>
+              <div>
+                <dt>技術のトピック</dt>
+                <dd>
+                  <ul>
+                    <li><strong>新しい仕訳の規則を作らない</strong>：かんたん入力は、既存の「振替」の取引を初期値つきで作る画面で、データの項目や仕訳の規則は増やしていません。登録した取引は通常の登録画面でそのまま開けます。生成される仕訳の表は通常の登録画面と同じ部品を共用し、登録前の重複の確認も同じ純関数で行います</li>
+                    <li><strong>組み合わせの検証を1か所に</strong>：事業用カードの振替は「事業 → 個人」に限り、事業側の口座に未払金を許し、支払方法（クレジットカード）と組で保存します。組の検証は1つの関数に集めました。損益・残高などすべての集計関数にこの形の振替を流しても結果が変わらないこと、カードの引落を消し込むと未払金が0になることをテストで確かめ、登録から消込までの流れを E2E で通しています</li>
+                    <li><strong>検証から保存までを1つのトランザクションに</strong>：消込済みの取引は区分や口座の変更を拒否します。この検証と保存を IndexedDB の1つのトランザクションにまとめ、取引の更新と消込の確定が同時に走っても食い違わないようにしました</li>
+                    <li><strong>件数は保存しない</strong>：よく使う科目の件数は、画面を開いたときに取引日のインデックスで1回数えるだけで、保存しません。入力中に選択肢の並びが動かないようにしています。共通の選択部品には見出しと区切りのグループを足し、既存の使い方はそのままにしました</li>
+                  </ul>
+                </dd>
+              </div>
+              <div>
+                <dt>主な技術</dt>
+                <dd>TypeScript ／ React 19 ／ Vite ／ Dexie.js（IndexedDB）／ Zod ／ Zustand ／ Tailwind CSS v4 ＋ shadcn/ui（Base UI）／ Vitest ／ Playwright</dd>
+              </div>
+              <div>
+                <dt>関連リンク</dt>
+                <dd><a href="../../ledger/">紹介ページ</a>、<a href="../../apps/ledger/">アプリを開く</a></dd>
+              </div>
+            </dl>
+            <div class="ct-devlog-shots">
+              <figure>
+                <a href="assets/ledger-quick-entry-card.webp" target="_blank" rel="noopener"><img src="assets/ledger-quick-entry-card.webp" alt="LEDGERのかんたん入力。「事業用カードで個人の買い物をした」を選び、金額・摘要・取引先を入力して、仕訳（借方 事業主貸・貸方 未払金）を開いた状態" width="1600" height="2155" loading="lazy" /></a>
+                <figcaption>かんたん入力（事業用カードでの個人の買い物）</figcaption>
+              </figure>
+              <figure>
+                <a href="assets/ledger-quick-entry-registered.webp" target="_blank" rel="noopener"><img src="assets/ledger-quick-entry-registered.webp" alt="LEDGERのかんたん入力。1件登録したあと、続けて「生活費を個人口座へ移した」を入力している状態。上に登録完了の表示、下にこの画面で登録した取引の一覧が出ている" width="1600" height="2276" loading="lazy" /></a>
+                <figcaption>続けて入力（登録完了の表示と、この画面で登録した取引）</figcaption>
+              </figure>
+            </div>
+          </article>
+          <article class="ct-work" id="workbill">
+            <p class="ct-work-label">Webアプリ・公開中</p>
+            <h2>WORKBILL（稼働報告・請求書）</h2>
+            <p class="ct-work-period">11月に公開した版：1.13.0 〜 1.14.0（3回）</p>
+            <dl class="ct-work-facts">
+              <div>
+                <dt>今月の主な変更</dt>
+                <dd>
+                  <ul>
+                    <li><strong>複数の契約から1通の注文請書</strong>：月ごとに依頼量が違う注文のように、同じ案件で期間を分けて登録した契約を選んで、1通の注文請書にまとめられるようにしました。印刷では金額の欄を「内訳のとおり」とし、期間・金額・条件の内訳の表を出します</li>
+                    <li><strong>概算の請求額</strong>：稼働カレンダーの「稼働実績と月末推定」の表に、契約から求めた請求額の概算（税込。税抜と、精算幅による超過・控除を併記）の列を追加しました。月の途中でも、実績と2通りの月末推定のそれぞれでいくらになりそうかが分かります</li>
+                    <li>注文請書の一覧で、下書きの取引先も正式名称で表示・検索するようにしました</li>
+                  </ul>
+                </dd>
+              </div>
+              <div>
+                <dt>技術のトピック</dt>
+                <dd>
+                  <ul>
+                    <li><strong>参照を配列に</strong>：注文請書が持つ契約への参照を1件から配列に変え、IndexedDB のマルチエントリーのインデックスで「この契約を含む請書」を引けるようにしました。データベースの移行で既存の請書を新しい形に変換し、更新前のバックアップも変換して復元します。「1つの契約を含む有効な請書は1通まで」の規則は、作成時と復元時の両方で検証します</li>
+                    <li><strong>既存の出力を変えない確認</strong>：契約が1件の請書の印刷は、変更前と同じ手順で撮った画像のハッシュが一致することを確かめ、見た目が変わっていないことを保証しました</li>
+                    <li><strong>計算は請求書と同じ経路で</strong>：概算の請求額は画面で独自に計算せず、請求書と同じ明細の生成と合計（消費税の端数処理を含む）を通す純関数で求めます。明細の生成から ID の付与を切り離した純関数を取り出して共用しました。表示だけの参考値で、保存するデータは変えていません</li>
+                  </ul>
+                </dd>
+              </div>
+              <div>
+                <dt>主な技術</dt>
+                <dd>TypeScript ／ React 19 ／ Vite ／ Dexie.js（IndexedDB）／ Zod ／ Zustand ／ Tailwind CSS v4 ＋ shadcn/ui（Base UI）／ Vitest ／ Playwright</dd>
+              </div>
+              <div>
+                <dt>関連リンク</dt>
+                <dd><a href="../../workbill/">紹介ページ</a>、<a href="../../apps/workbill/">アプリを開く</a></dd>
+              </div>
+            </dl>
+            <div class="ct-devlog-shots">
+              <figure>
+                <a href="assets/workbill-calendar-estimate.webp" target="_blank" rel="noopener"><img src="assets/workbill-calendar-estimate.webp" alt="WORKBILLの稼働カレンダーの「稼働実績と月末推定」。実績と2通りの月末推定の行ごとに、税込の請求額（概算）と、税抜額・精算幅による控除や超過の額が並んでいる" width="1600" height="868" loading="lazy" /></a>
+                <figcaption>稼働実績と月末推定の概算の請求額</figcaption>
+              </figure>
+              <figure>
+                <a href="assets/workbill-order-acceptance-combined.webp" target="_blank" rel="noopener"><img src="assets/workbill-order-acceptance-combined.webp" alt="WORKBILLの注文請書の印刷用表示。期間の違う3つの契約を1通にまとめ、金額の欄は「内訳のとおり」で、期間ごとの月額と精算の条件が内訳の表に並んでいる" width="1600" height="1188" loading="lazy" /></a>
+                <figcaption>3つの契約をまとめた注文請書</figcaption>
+              </figure>
+            </div>
+          </article>
+          <article class="ct-work" id="ridemetrics">
+            <p class="ct-work-label">iOSアプリ・App Storeで配信中</p>
+            <h2>Ride Metrics</h2>
+            <p class="ct-work-period">11月に公開した版：1.1.0（11月19日）・1.2.0（11月25日）・1.2.1（11月29日）</p>
+            <dl class="ct-work-facts">
+              <div>
+                <dt>今月の主な変更</dt>
+                <dd>
+                  <ul>
+                    <li><strong>ロック画面・Dynamic Island の表示</strong>：ライド中の現在速度・距離・バイクタイム・状態（走行中・自動停止など）を、ライブアクティビティでロック画面と Dynamic Island に表示するようにしました（1.1.0）</li>
+                    <li><strong>ウィジェット</strong>：ホーム画面とロック画面のウィジェットを追加しました（1.2.0）。ホーム画面の小サイズは今月の回数・総距離・総バイクタイム、中サイズはそれに加えて前回のライド（日付・距離・バイクタイム・平均速度・消費カロリー）、ロック画面の長方形は今月の距離・回数と前回のライドの日付・距離を表示します</li>
+                    <li>統計画面の期間送りの矢印を大きくして VoiceOver の読み上げラベルを付け、設定画面にアプリのバージョンとビルド番号を表示するようにしました</li>
+                    <li>パワーセーブ（無操作のときに画面を暗くする機能）から戻っても画面が暗いままになることがある不具合（1.2.0）と、計測中にまれにアプリが終了する不具合（1.2.1）を直しました</li>
+                  </ul>
+                </dd>
+              </div>
+              <div>
+                <dt>技術のトピック</dt>
+                <dd>
+                  <ul>
+                    <li><strong>拡張は表示だけ</strong>：ライブアクティビティもウィジェットも、計測・保存の経路には手を入れず、アプリが整形済みの文字列と集計値を渡し、拡張は表示するだけにしています。渡すデータに座標・地名・地図を含めないことを、型の項目をテストで固定して守っています</li>
+                    <li><strong>更新の間引き</strong>：ライブアクティビティは、状態の変化はすぐ、表示する文字列の変化は3秒以上あけて、変化がなければ30秒ごとに更新します。この判定は純関数で、バイクタイムは iOS のタイマー表示で毎秒進めます。開始・更新・終了の失敗が計測に影響しないことを、エラーを注入するテストで確かめています</li>
+                    <li><strong>ウィジェットの要約と月の替わり目</strong>：アプリが App Group に要約の JSON を書き、内容が前回と同じなら書き出しも再読み込みの依頼もしません。月が替わったあと、アプリを開くまで先月の値を今月として出さないよう、暦の種類・年・月・閏月で照合し、月の初めと終わりだけ1時間ごとの読み直しを頼みます。タイムゾーンの変更・閏月・仏暦・イスラム暦のケースをテストしています</li>
+                    <li><strong>実走のログから原因を特定</strong>：画面が暗いままになる不具合は、実走で取ったログから「暗くする書き込みが遅れて反映され、その暗い値を元の明るさとして記録していた」流れを突き止め、同じ流れを再現する回帰テストを足してから直しました</li>
+                    <li><strong>センサーの通知を逐次に</strong>：App Store のクラッシュレポートから、モーションセンサーの通知が並行に届いて集計用の配列を同時に書き換えていたことが分かりました。通知を逐次のキューで処理し、開始・停止と共有する状態を Mutex で守り、8つのスレッドから同時に送るテストで確かめています</li>
+                  </ul>
+                </dd>
+              </div>
+              <div>
+                <dt>主な技術</dt>
+                <dd>Swift 6 ／ SwiftUI ／ SwiftData ／ ActivityKit ／ WidgetKit ／ Core Location ／ Core Motion ／ MapKit ／ HealthKit ／ Swift Testing</dd>
+              </div>
+              <div>
+                <dt>関連リンク</dt>
+                <dd><a href="../../ridemetrics/">紹介ページ</a>、<a href="https://apps.apple.com/jp/app/id6809061164">App Store</a></dd>
+              </div>
+            </dl>
+            <div class="ct-devlog-shots">
+              <figure>
+                <a href="assets/ridemetrics-widgets.webp" target="_blank" rel="noopener"><img src="assets/ridemetrics-widgets.webp" alt="Ride Metricsのホーム画面ウィジェット。小サイズに今月の回数・総距離・総バイクタイム、中サイズには加えて前回のライドの距離・バイクタイム・平均速度・消費カロリーが表示されている" width="1600" height="750" loading="lazy" /></a>
+                <figcaption>ホーム画面のウィジェット（小・中。サンプルデータ）</figcaption>
+              </figure>
+              <figure>
+                <a href="assets/ridemetrics-lockscreen.webp" target="_blank" rel="noopener"><img src="assets/ridemetrics-lockscreen.webp" alt="Ride Metricsのロック画面の表示のイメージ。上に長方形のウィジェット（今月の距離と回数、前回のライドの日付と距離）、下にライブアクティビティ（速度・距離・バイクタイム）" width="1600" height="750" loading="lazy" /></a>
+                <figcaption>ロック画面のウィジェットとライブアクティビティ（イメージ。サンプルデータ）</figcaption>
+              </figure>
+            </div>
+          </article>
+          <article class="ct-work" id="nyanclimb">
+            <p class="ct-work-label">iOSゲーム・App Storeで配信中</p>
+            <h2>にゃんくらいむ</h2>
+            <p class="ct-work-period">11月に公開した版：1.0.1（11月15日）</p>
+            <dl class="ct-work-facts">
+              <div>
+                <dt>今月の主な変更</dt>
+                <dd>
+                  <ul>
+                    <li>回復アイテム（キャットフードと水のセット）の絵を、仮の素材から最終の素材に差し替えました</li>
+                    <li>設定画面にアプリのバージョンとビルド番号を表示するようにしました</li>
+                  </ul>
+                </dd>
+              </div>
+              <div>
+                <dt>技術のトピック</dt>
+                <dd>
+                  <ul>
+                    <li><strong>素材の機械検査</strong>：アイテムの画像は、大きさ・透過・四隅が透明であること・周りの余白をテストで機械的に検査しています。単色の背景で生成した画像は背景をキー抜きして輪郭の色かぶりを除き、背景色の画素が残っていないことを確かめてから組み込みました。ゲームの決まりには影響しないため、ゲームバランスの版は上げていません</li>
+                    <li><strong>表示の作り方を共通に</strong>：バージョンの表示は Ride Metrics と同じ純関数で Info.plist の値から作り、値が無い項目は「-」にします。長押しでコピーでき、App Store 版・TestFlight 版・開発版のどれを動かしているかを見分けられます</li>
+                  </ul>
+                </dd>
+              </div>
+              <div>
+                <dt>主な技術</dt>
+                <dd>Swift 6 ／ SpriteKit ／ SwiftUI ／ Core Motion ／ SwiftData ／ Google Mobile Ads（AdMob）・UMP ／ Swift Testing</dd>
+              </div>
+              <div>
+                <dt>関連リンク</dt>
+                <dd><a href="../../nyanclimb/">紹介ページ</a>、<a href="https://apps.apple.com/jp/app/id6809079250">App Store</a></dd>
+              </div>
+            </dl>
+            <div class="ct-devlog-shots ct-devlog-shots-portrait">
+              <figure>
+                <a href="../../nyanclimb/assets/screenshots/02-spaceship.jpg" target="_blank" rel="noopener"><img src="../../nyanclimb/assets/screenshots/02-spaceship.jpg" alt="にゃんくらいむのプレイ画面。星空の宇宙空間で、床の上に宇宙船が止まっている" width="590" height="1282" loading="lazy" /></a>
+                <figcaption>プレイ画面（宇宙）</figcaption>
+              </figure>
+            </div>
+          </article>
+          <article class="ct-work" id="platform">
+            <p class="ct-work-label">共通の開発基盤</p>
+            <h2>開発の進め方・共通部品</h2>
+            <dl class="ct-work-facts">
+              <div>
+                <dt>今月の主な変更</dt>
+                <dd>
+                  <ul>
+                    <li><strong>GitHub の Organization へ移行</strong>：リポジトリを個人のアカウントから GitHub の Organization へ移しました。Webアプリの配信元のドメインは変わらないため、ブラウザに保存したデータはそのまま使えます。サイトの公開を自動で行うワークフローの参照先と権限も、Organization に合わせて作り直しました</li>
+                    <li><strong>Xcode が書き出すファイルの書き方をそろえる</strong>：String Catalog（翻訳の文言の表）とプロジェクトファイルを Xcode と違う書き方でコミットしていたため、Xcode で開くたびに全体が書き換わり、差分が残っていました。Xcode と同じ書き方で書き出す整形スクリプトを用意し、iOS アプリのファイルをすべてそろえました</li>
+                    <li><strong>開発状況のページ</strong>：公式サイトに、この月ごとの開発状況のページを設けました。毎月の作り方と、公開リポジトリに書かないことの決まりを設計書にまとめています</li>
+                  </ul>
+                </dd>
+              </div>
+              <div>
+                <dt>技術のトピック</dt>
+                <dd>
+                  <ul>
+                    <li><strong>Xcode と同じかをバイト単位で確認</strong>：アプリをビルドして出た文字列の抽出結果を、Xcode と同じ同期ツール（xcstringstool）でカタログのコピーにかけ、コミット済みのファイルとバイト単位で一致することを確かめました。キーの並びは Unicode のスカラー値の順で、一般的な JSON の整形（キーの並べ替え）とは日本語・記号の順が違う点も整形スクリプトで合わせています</li>
+                    <li><strong>空の文言を作らない</strong>：空の文字列を表示用の文言として渡すと、Xcode が空のキーをカタログに足してしまうため、そうした箇所は翻訳の対象にしない書き方に改め、ルールとして明文化しました</li>
+                    <li><strong>月の区切りは日本時間で</strong>：開発状況の材料にするプルリクエストは、日本時間の「月初以上・翌月初未満」で検索します。日付だけの検索は UTC の日付で判定され、月初の0〜9時（日本時間）の分を取りこぼすためです</li>
+                  </ul>
+                </dd>
+              </div>
+            </dl>
+          </article>
+        </div>
+
+        <div class="ct-works-footer">
+          <p>各プロダクトの公開・更新のお知らせは、お知らせ一覧に載せています。</p>
+          <div class="ct-buttons">
+            <a class="ct-button ct-button-primary" href="../">開発状況の一覧へ</a>
+            <a class="ct-button ct-button-secondary" href="../../products/">自社プロダクト</a>
+            <a class="ct-button ct-button-secondary" href="../../news/">お知らせ一覧</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="ct-footer">
+    <div class="ct-container ct-footer-inner">
+      <span>© Catrare Tech</span>
+      <span class="ct-footer-links">
+        <a href="../../privacy/">プライバシーポリシー</a>
+        <a href="../../news/">お知らせ一覧</a>
+        <a href="../../devlog/">開発状況</a>
+      </span>
+    </div>
+  </footer>
+  <script src="../../assets/home.js" defer></script>
+</body>
+</html>
