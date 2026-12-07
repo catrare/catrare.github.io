@@ -31,16 +31,6 @@
       "publishedAtLabel": "2026年12月2日"
     },
     {
-      "number": 1092,
-      "title": "Ride Metrics 1.3.0 を公開しました",
-      "app": "ridemetrics",
-      "appLabel": "Ride Metrics",
-      "kind": "update",
-      "kindLabel": "アップデート",
-      "publishedAt": "2026-12-02",
-      "publishedAtLabel": "2026年12月2日"
-    },
-    {
       "number": 1089,
       "title": "Catrare Deduct 1.8.3 を公開しました",
       "app": "deduct",
@@ -59,16 +49,6 @@
       "kindLabel": "アップデート",
       "publishedAt": "2026-12-01",
       "publishedAtLabel": "2026年12月1日"
-    },
-    {
-      "number": 1035,
-      "title": "Ride Metrics 1.2.0 を公開しました（ホーム画面・ロック画面のウィジェットに対応）",
-      "app": "ridemetrics",
-      "appLabel": "Ride Metrics",
-      "kind": "update",
-      "kindLabel": "アップデート",
-      "publishedAt": "2026-11-25",
-      "publishedAtLabel": "2026年11月25日"
     },
     {
       "number": 975,
