@@ -67,7 +67,8 @@
             The App measures and records your bike rides, including route, speed, elevation, and calories burned.
             Ride data is <strong>stored on the device running the App first</strong>, and is never sent to any server
             we operate or to any third-party advertising or analytics provider. The App does not include any
-            advertising SDK, analytics SDK, or tracking SDK.
+            advertising SDK, analytics SDK, or tracking SDK. Any title or notes you add to a ride are also stored on
+            the device as part of the ride record and are used to display and search your ride history.
           </p>
           <p>
             However, data may also be stored or sent outside the device (to Apple services, or to a destination you
@@ -120,7 +121,9 @@
             Only if you enable Calendar integration, a summary of each recorded ride (time, distance, average speed,
             and calories burned), together with any title or notes you added to the ride, is added to your calendar
             as an event. If you change the title or notes of a ride that is already in your calendar, the App updates
-            that event. The App reads your calendar to avoid duplicate entries and to determine whether an event
+            that event only while Calendar integration is enabled, calendar access is allowed, and the existing event
+            can be found. Changes or deletions made after you turn off Calendar integration or revoke access are not
+            reflected in the event; you can edit or delete any text left in the event from the Calendar app. The App reads your calendar to avoid duplicate entries and to determine whether an event
             should be updated or deleted, but it never adds location data it recorded, or place names derived from
             it, to an event (any text you write in a title or notes, including place names, is added as is). Depending on your calendar settings, added events may sync to a
             calendar service such as iCloud.
