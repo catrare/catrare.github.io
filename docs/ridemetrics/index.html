@@ -6,14 +6,14 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
   <title>Ride Metrics | カトレアテック</title>
-  <meta name="description" content="自転車ライドのルート・速度・距離・消費カロリーを計測するiPhoneアプリ「Ride Metrics」の紹介ページです。ヘルスケア・カレンダー連携、地図表示、走行後の詳細な統計を無料で利用できます。" />
+  <meta name="description" content="自転車ライドのルート・速度・距離・消費カロリーを計測するiPhoneアプリ「Ride Metrics」の紹介ページです。ヘルスケア・カレンダー連携、地図表示、ライド画面のカスタマイズ、ライドのタイトル・メモ、走行後の詳細な統計を無料で利用できます。" />
   <link rel="canonical" href="https://www.catrare-tech.jp/ridemetrics/" />
   <link rel="alternate" hreflang="ja" href="https://www.catrare-tech.jp/ridemetrics/" />
   <link rel="alternate" hreflang="en" href="https://www.catrare-tech.jp/ridemetrics/en/" />
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="カトレアテック" />
   <meta property="og:title" content="Ride Metrics | カトレアテック" />
-  <meta property="og:description" content="自転車ライドのルート・速度・距離・消費カロリーを計測するiPhoneアプリ「Ride Metrics」の紹介ページです。ヘルスケア・カレンダー連携、地図表示、走行後の詳細な統計を無料で利用できます。" />
+  <meta property="og:description" content="自転車ライドのルート・速度・距離・消費カロリーを計測するiPhoneアプリ「Ride Metrics」の紹介ページです。ヘルスケア・カレンダー連携、地図表示、ライド画面のカスタマイズ、ライドのタイトル・メモ、走行後の詳細な統計を無料で利用できます。" />
   <meta property="og:url" content="https://www.catrare-tech.jp/ridemetrics/" />
   <meta property="og:image" content="https://www.catrare-tech.jp/assets/og/ridemetrics.png" />
   <meta property="og:image:width" content="1200" />
@@ -113,9 +113,30 @@
           </div>
 
           <div class="service-card">
+            <h3>Siri・ショートカットから開始</h3>
+            <p>
+              Siri・ショートカット App・アクションボタンから、ライドを開始できます。Siriには「Ride Metricsでライドを開始」と話しかけます。
+            </p>
+          </div>
+
+          <div class="service-card">
             <h3>ライド履歴・統計</h3>
             <p>
               ライドごとの詳細（距離・速度・登り/降り・消費カロリー・区間別スピード）に加え、月間サマリー・直近10ライドのサマリーを確認できます。自己ベスト（最長距離・最長バイクタイム・最大の登り・最高平均速度）と、月の距離目標の達成度も表示します。
+            </p>
+          </div>
+
+          <div class="service-card">
+            <h3>タイトル・メモ</h3>
+            <p>
+              結果の画面と履歴の詳細で、ライドにタイトルとメモを付けられます。走った道や気づいたことを書き残せます。タイトルは履歴の一覧にも表示します。
+            </p>
+          </div>
+
+          <div class="service-card">
+            <h3>履歴の検索</h3>
+            <p>
+              履歴を、タイトル・メモ・日付で検索できます。空白で区切って複数の言葉を入れると、すべてを含むライドに絞り込みます。
             </p>
           </div>
 
@@ -129,14 +150,14 @@
           <div class="service-card">
             <h3>ヘルスケア・カレンダー連携</h3>
             <p>
-              任意で有効にすると、ワークアウトをヘルスケアへ保存し、ライド要約をカレンダーへ登録できます。
+              任意で有効にすると、ワークアウトをヘルスケアへ保存し、ライド要約をカレンダーへ登録できます。付けたタイトル・メモも予定に入り、予定のURLからそのライドの詳細を開けます。
             </p>
           </div>
 
           <div class="service-card">
             <h3>CSV / GPXエクスポート</h3>
             <p>
-              計測したライドをCSV・GPX形式で書き出し、他のサービスやアプリへ共有できます。
+              計測したライドをCSV・GPX形式で書き出し、他のサービスやアプリへ共有できます。付けたタイトル・メモも書き出します。
             </p>
           </div>
         </div>
@@ -147,28 +168,38 @@
       <div class="container">
         <div class="section-title">
           <h2>Screenshots</h2>
-          <p>ホーム、計測中、履歴詳細の画面です。</p>
+          <p>ホーム、ライド中、履歴の画面です。</p>
         </div>
 
-        <div class="screenshots">
+        <div class="screenshots screenshots-portrait">
           <figure class="screenshot-card">
-            <img src="assets/screenshots/01-top.jpg" alt="Ride Metricsのホーム画面。月間サマリーと直近ライドを表示" loading="lazy" />
+            <img src="assets/screenshots/01-home.webp" alt="Ride Metricsのホーム画面。今月のサマリーと距離目標の達成度、直近10ライドのサマリー、前回のライドを表示" width="640" height="1391" loading="lazy" />
             <figcaption>ホーム</figcaption>
           </figure>
 
           <figure class="screenshot-card">
-            <img src="assets/screenshots/02-in-progress.jpg" alt="ライド計測中の画面。速度・距離・タイムと速度グラフを表示" loading="lazy" />
-            <figcaption>計測中（グラフ表示）</figcaption>
+            <img src="assets/screenshots/02-ride.webp" alt="ライド中の既定の画面。速度・バイクタイム・距離・登り・消費カロリーなどの数値と、標高を重ねた速度グラフを表示" width="640" height="1391" loading="lazy" />
+            <figcaption>ライド中（既定の画面）</figcaption>
           </figure>
 
           <figure class="screenshot-card">
-            <img src="assets/screenshots/03-map-dark.jpg" alt="ライド計測中の画面（ダークモード）。地図表示に切り替えた状態" loading="lazy" />
-            <figcaption>計測中（地図表示・ダークモード）</figcaption>
+            <img src="assets/screenshots/03-ride-custom.webp" alt="ライド中のカスタム画面。現在速度を大きく、距離・勾配・区間タイム・現在の標高・時刻を並べ、下に地図を表示" width="640" height="1391" loading="lazy" />
+            <figcaption>ライド中（カスタム画面）</figcaption>
           </figure>
 
           <figure class="screenshot-card">
-            <img src="assets/screenshots/04-history.jpg" alt="ライド履歴詳細画面。速度の推移と区間別スピードを表示" loading="lazy" />
-            <figcaption>履歴詳細</figcaption>
+            <img src="assets/screenshots/04-large-map.webp" alt="ライド中の大きな地図の画面。上に現在速度と距離、その下に走行ルートの地図を大きく表示" width="640" height="1391" loading="lazy" />
+            <figcaption>ライド中（大きな地図）</figcaption>
+          </figure>
+
+          <figure class="screenshot-card">
+            <img src="assets/screenshots/05-history-detail.webp" alt="履歴詳細の画面。上にライドのタイトルとメモ、その下に距離・速度などの数値、速度と標高の推移、区間別スピードを表示" width="640" height="1391" loading="lazy" />
+            <figcaption>履歴詳細（タイトル・メモ）</figcaption>
+          </figure>
+
+          <figure class="screenshot-card">
+            <img src="assets/screenshots/06-history-search.webp" alt="履歴の検索画面。検索欄に入れた言葉を含むライドが一覧に並ぶ" width="640" height="1391" loading="lazy" />
+            <figcaption>履歴の検索</figcaption>
           </figure>
         </div>
       </div>
