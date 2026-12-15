@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "number": 1256,
+      "title": "Ride Metrics 1.7.0 を公開しました",
+      "app": "ridemetrics",
+      "appLabel": "Ride Metrics",
+      "kind": "update",
+      "kindLabel": "アップデート",
+      "publishedAt": "2026-12-16",
+      "publishedAtLabel": "2026年12月16日"
+    },
+    {
       "number": 1199,
       "title": "Ride Metrics 1.6.0 を公開しました",
       "app": "ridemetrics",
