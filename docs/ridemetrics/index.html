@@ -101,7 +101,7 @@
           <div class="service-card">
             <h3>ライド画面のカスタマイズ</h3>
             <p>
-              カスタム画面を2枚まで作り、19種類の数値（勾配・現在の標高・最高／最低の標高・区間タイム・今月の距離・電池残量など）と速度グラフ・地図を、好きな大きさで並べられます。大きな地図では、ヘディングアップ・衛星画像・拡大／縮小に対応し、地図の上に数値を3つまで重ねられます。ライド中は、左右のフリックか画面上部の点のタップで画面を切り替えます。最後の画面の次は最初の画面に戻ります（既定の画面の地図と大きな地図の上では、フリックすると地図が動くので、地図の外をフリックします）。
+              カスタム画面を2枚まで作り、20種類の数値（ペース・勾配・現在の標高・最高／最低の標高・区間タイム・今月の距離・電池残量など）と、アナログ風の速度メーター・速度グラフ・地図を、好きな大きさで並べられます。速度メーターの色は5つから選べます。大きな地図では、ヘディングアップ・衛星画像・拡大／縮小に対応し、地図の上に数値を3つまで重ねられます。ライド中は、左右のフリックか画面上部の点のタップで画面を切り替えます。最後の画面の次は最初の画面に戻ります（既定の画面の地図と大きな地図の上では、フリックすると地図が動くので、地図の外をフリックします）。
             </p>
           </div>
 
@@ -137,6 +137,13 @@
             <h3>ライドの分析・地図</h3>
             <p>
               ライドの結果と履歴の詳細を、「概要」「分析」「地図」のタブで確認できます。ルートは速度で色分けして表示します。分析では、速度帯ごとの時間、最速の区間（1 km・5 km・10 km）、登り（平均勾配・最大勾配・上昇率 VAM）、停止とペース配分を確認できます。地図タブでは、ルートを大きく表示し、拡大／縮小・標準／衛星の切り替えができます。概要には、ライド中に使った電池（開始から終了までの残量と、1時間あたりの減り）も表示します。
+            </p>
+          </div>
+
+          <div class="service-card">
+            <h3>地図の印</h3>
+            <p>
+              走ったルートの地図に、スタート・ゴール・止まっていた場所の印を自動で表示します。ライド中は画面上部のボタンで、今いる場所に印を付けられます。走ったあとは、地図を長押しして印を足し、種類（休憩・景色・食事・注意など）と一言を付けられます。印はあとから編集・削除できます。
             </p>
           </div>
 
@@ -178,7 +185,7 @@
           <div class="service-card">
             <h3>CSV / GPXエクスポート</h3>
             <p>
-              計測したライドをCSV・GPX形式で書き出し、他のサービスやアプリへ共有できます。付けたタイトル・メモは、概要CSVとルートGPXに入ります（位置情報CSVには入りません）。
+              計測したライドをCSV・GPX形式で書き出し、他のサービスやアプリへ共有できます。付けたタイトル・メモは、概要CSVとルートGPXに入ります（位置情報CSVには入りません）。自分で付けた地図の印は、ルートGPXに地点として入ります。
             </p>
           </div>
 
@@ -196,18 +203,18 @@
       <div class="container">
         <div class="section-title">
           <h2>Screenshots</h2>
-          <p>ライド中、ホーム、履歴、統計、設定、ウィジェットの画面です。</p>
+          <p>ライド中、地図の印、ホーム、履歴、統計、ウィジェットの画面です。</p>
         </div>
 
         <div class="screenshots screenshots-portrait">
           <figure class="screenshot-card">
-            <img src="assets/screenshots/01-ride-custom.webp" alt="「ライド画面を、自分好みに。」ライド中のカスタム画面。現在速度を大きく、距離・勾配・区間タイム・現在の標高・時刻を並べ、下に地図を表示" width="640" height="1391" loading="lazy" />
-            <figcaption>ライド中（カスタム画面）</figcaption>
+            <img src="assets/screenshots/01-speedometer.webp" alt="「速度を、メーターで。」ライド中のカスタム画面。アナログ風の速度メーターを大きく表示し、下にペース・距離・平均速度・バイクタイムと、印を付けたルートの地図を並べる" width="640" height="1391" loading="lazy" />
+            <figcaption>ライド中（速度メーター）</figcaption>
           </figure>
 
           <figure class="screenshot-card">
-            <img src="assets/screenshots/02-editor.webp" alt="「並べ替えは、長押しで動かすだけ。」ライド画面の編集。カスタム画面の数値と地図を、長押しで動かして並べ替える" width="640" height="1391" loading="lazy" />
-            <figcaption>ライド画面の編集</figcaption>
+            <img src="assets/screenshots/02-map-markers.webp" alt="「走った道に、印を残す。」履歴詳細の地図タブ。速度で色分けしたルートの上に、スタート・ゴール・止まっていた場所の印と、自分で付けた印を表示し、「パン屋」の印の吹き出しを開いている" width="640" height="1391" loading="lazy" />
+            <figcaption>地図の印</figcaption>
           </figure>
 
           <figure class="screenshot-card">
@@ -216,33 +223,33 @@
           </figure>
 
           <figure class="screenshot-card">
-            <img src="assets/screenshots/04-large-map.webp" alt="「大きな地図で、道を確かめる。」ライド中の大きな地図の画面。上に現在速度と距離、その下に走行ルートの地図を大きく表示し、地図の上に数値を3つ重ねる" width="640" height="1391" loading="lazy" />
+            <img src="assets/screenshots/04-ride-custom.webp" alt="「ライド画面を、自分好みに。」ライド中のカスタム画面。現在速度を大きく、距離・勾配・区間タイム・現在の標高・時刻を並べ、下に地図を表示" width="640" height="1391" loading="lazy" />
+            <figcaption>ライド中（カスタム画面）</figcaption>
+          </figure>
+
+          <figure class="screenshot-card">
+            <img src="assets/screenshots/05-editor.webp" alt="「並べ替えは、長押しで動かすだけ。」ライド画面の編集。カスタム画面の数値と地図を、長押しで動かして並べ替える" width="640" height="1391" loading="lazy" />
+            <figcaption>ライド画面の編集</figcaption>
+          </figure>
+
+          <figure class="screenshot-card">
+            <img src="assets/screenshots/06-large-map.webp" alt="「大きな地図で、道を確かめる。」ライド中の大きな地図の画面。上に現在速度と距離、その下に走行ルートの地図を大きく表示し、地図の上に数値を3つ重ねる" width="640" height="1391" loading="lazy" />
             <figcaption>ライド中（大きな地図）</figcaption>
           </figure>
 
           <figure class="screenshot-card">
-            <img src="assets/screenshots/05-ride.webp" alt="「走りながら、ひと目で。」ライド中の既定の画面。速度・バイクタイム・距離・登り・消費カロリーなどの数値と、標高を重ねた速度グラフを表示" width="640" height="1391" loading="lazy" />
-            <figcaption>ライド中（既定の画面）</figcaption>
-          </figure>
-
-          <figure class="screenshot-card">
-            <img src="assets/screenshots/06-history-analysis.webp" alt="「走りを、タブで振り返る。」履歴詳細の分析タブ。概要・分析・地図のタブの下に、速度と標高の推移、速度帯ごとの時間、最速の区間、登りを表示" width="640" height="1391" loading="lazy" />
+            <img src="assets/screenshots/07-history-analysis.webp" alt="「走りを、タブで振り返る。」履歴詳細の分析タブ。概要・分析・地図のタブの下に、速度と標高の推移、速度帯ごとの時間、最速の区間、登りを表示" width="640" height="1391" loading="lazy" />
             <figcaption>履歴詳細（分析タブ）</figcaption>
           </figure>
 
           <figure class="screenshot-card">
-            <img src="assets/screenshots/07-history-sort.webp" alt="「履歴を、並べ替えて探す。」履歴の一覧で並べ替えのメニューを開いたところ。日時・距離・バイクタイム・平均速度・消費カロリー・登りの順を選べる" width="640" height="1391" loading="lazy" />
+            <img src="assets/screenshots/08-history-sort.webp" alt="「履歴を、並べ替えて探す。」履歴の一覧で並べ替えのメニューを開いたところ。日時・距離・バイクタイム・平均速度・消費カロリー・登りの順を選べる" width="640" height="1391" loading="lazy" />
             <figcaption>履歴の並べ替え</figcaption>
           </figure>
 
           <figure class="screenshot-card">
-            <img src="assets/screenshots/08-statistics-month.webp" alt="「月ごと・年ごとに振り返る。」統計の月次の画面。今月の目標と、ライド件数・総距離などの集計を前の月との増減つきで表示" width="640" height="1391" loading="lazy" />
+            <img src="assets/screenshots/09-statistics-month.webp" alt="「月ごと・年ごとに振り返る。」統計の月次の画面。今月の目標と、ライド件数・総距離などの集計を前の月との増減つきで表示" width="640" height="1391" loading="lazy" />
             <figcaption>統計（月次）</figcaption>
-          </figure>
-
-          <figure class="screenshot-card">
-            <img src="assets/screenshots/09-settings.webp" alt="「設定は、ひと目で。」設定のトップ。ライド画面のカスタマイズと月の距離目標の下に、計測・表示・カロリー計算・連携のページへの入口を、それぞれの今の設定とともに並べる" width="640" height="1391" loading="lazy" />
-            <figcaption>設定</figcaption>
           </figure>
 
           <figure class="screenshot-card">
