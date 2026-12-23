@@ -73,7 +73,11 @@
             the device was charged during the ride, are also stored on the device as part of the ride record
             (version 1.8.0 and later). Markers you add to the map (location, time, type, and note), and a record of any
             automatic markers (start, finish, and stops) you edit or delete, are also stored on the device as part of
-            the ride record (version 1.11.0 and later).
+            the ride record (version 1.11.0 and later). If you edit an automatic marker and save it, it is stored as a
+            marker you added.
+            Your app settings (such as the body weight you entered, automatic stop conditions, units and language, your
+            monthly distance goal, the layout of your ride screens and the speedometer color, and how long a stop must
+            last to be marked) are also stored on the device.
           </p>
           <p>
             However, data may also be stored or sent outside the device (to Apple services, or to a destination you
@@ -114,7 +118,7 @@
             Read and write access are controlled independently, by two separate settings:
           </p>
           <ul>
-            <li>Read (body weight): if you set your weight source to Apple Health in the App's Calorie settings, your body weight is read, with your permission, to improve the accuracy of calorie calculations. This setting is independent of Apple Health integration below — it applies even if Apple Health integration is off.</li>
+            <li>Read (body weight): if you set your weight source to Apple Health in the App's Calorie settings, your body weight is read, with your permission, to improve the accuracy of calorie calculations. This setting is independent of Apple Health integration below — it applies even if Apple Health integration is off. The weight used for calorie calculations, including a value read from Apple Health, is stored on your device as part of the ride record.</li>
             <li>Write (workouts): if you enable Apple Health integration, recorded rides are saved to Apple Health as workouts, including distance, calories burned, and the GPS route.</li>
           </ul>
           <p>
@@ -136,8 +140,10 @@
 
           <h2>3. Data Export</h2>
           <p>
-            The App can export ride data as CSV or GPX files. Exported files may contain location data and any title or notes you added to a ride. GPX files also
-            include the markers you added to the map (location, time, type, and note; version 1.11.0 and later). If you
+            The App can export ride data as CSV or GPX files. Exported files may contain location data and any title or notes you added to a ride. The Summary CSV
+            also includes the weight used for calorie calculations, including a value read from Apple Health. GPX files also
+            include the markers you added to the map (location, time, type, and note), including automatic markers you
+            edited and saved (version 1.11.0 and later). If you
             choose to share an exported file outside the device or with a third party, how that data is handled
             afterward is the responsibility of the recipient.
           </p>
