@@ -71,7 +71,9 @@
             the device as part of the ride record and are used to display and search your ride history.
             To show the battery used during a ride, the battery level at the start and end of each ride, and whether
             the device was charged during the ride, are also stored on the device as part of the ride record
-            (version 1.8.0 and later).
+            (version 1.8.0 and later). Markers you add to the map (location, time, type, and note), and a record of any
+            automatic markers (start, finish, and stops) you edit or delete, are also stored on the device as part of
+            the ride record (version 1.11.0 and later).
           </p>
           <p>
             However, data may also be stored or sent outside the device (to Apple services, or to a destination you
@@ -127,14 +129,15 @@
             that event only while Calendar integration is enabled, calendar access is allowed, and the existing event
             can be found. Changes or deletions made after you turn off Calendar integration or revoke access are not
             reflected in the event; you can edit or delete any text left in the event from the Calendar app. The App reads your calendar to avoid duplicate entries and to determine whether an event
-            should be updated or deleted, but it never adds location data it recorded, or place names derived from
-            it, to an event (any text you write in a title or notes, including place names, is added as is). Depending on your calendar settings, added events may sync to a
+            should be updated or deleted, but it never adds location data it recorded, place names derived from
+            it, or map markers to an event (any text you write in a title or notes, including place names, is added as is). Depending on your calendar settings, added events may sync to a
             calendar service such as iCloud.
           </p>
 
           <h2>3. Data Export</h2>
           <p>
-            The App can export ride data as CSV or GPX files. Exported files may contain location data and any title or notes you added to a ride. If you
+            The App can export ride data as CSV or GPX files. Exported files may contain location data and any title or notes you added to a ride. GPX files also
+            include the markers you added to the map (location, time, type, and note; version 1.11.0 and later). If you
             choose to share an exported file outside the device or with a third party, how that data is handled
             afterward is the responsibility of the recipient.
           </p>
@@ -147,7 +150,7 @@
 
           <h3>In-App Data</h3>
           <p>
-            Deleting a ride removes it from the App's on-device storage, and this cannot be undone by the App
+            Deleting a ride removes it, including its map markers, from the App's on-device storage, and this cannot be undone by the App
             itself. Uninstalling the App from your device also permanently removes all ride records stored on the
             device. However, the App's data is included in standard iOS device backups (such as iCloud Backup or a
             local backup to a computer) by design. If a backup made before the deletion still exists, restoring that
@@ -201,7 +204,7 @@
             Contact Form
           </a>
 
-          <p class="legal-date">Effective date: September 14, 2026<br />Last updated: December 16, 2026</p>
+          <p class="legal-date">Effective date: September 14, 2026<br />Last updated: December 23, 2026</p>
         </article>
       </div>
     </section>
