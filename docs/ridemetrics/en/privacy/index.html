@@ -76,8 +76,11 @@
             the ride record (version 1.11.0 and later). If you edit an automatic marker and save it, it is stored as a
             marker you added.
             Your app settings (such as the body weight you entered, automatic stop conditions, units and language, your
-            monthly distance goal, the layout of your ride screens and the speedometer color, and how long a stop must
+            monthly distance goal, the layout and theme of your ride screens (the speedometer color in version 1.11.0), and how long a stop must
             last to be marked) are also stored on the device.
+            If you choose one of your photos as a ride screen background, an image cropped from that photo to fit the
+            screen is also stored on the device and used to display the ride screen (version 1.12.0 and later; see
+            Sections 2 and 4).
           </p>
           <p>
             However, data may also be stored or sent outside the device (to Apple services, or to a destination you
@@ -138,6 +141,16 @@
             calendar service such as iCloud.
           </p>
 
+          <h3>Photos (Ride Screen Background)</h3>
+          <p>
+            Only if you use a photo as a ride screen background, the App receives the single photo you choose in the
+            standard iOS photo picker (version 1.12.0 and later). The App does not ask for access to your photo library
+            and cannot see photos you did not choose. Only an image cropped to fit the screen is stored; information
+            attached to the original photo, such as where and when it was taken, is not stored. This image is never
+            sent to us or to any third party, and is not included in CSV or GPX exports or in the Apple Health and
+            Calendar integrations.
+          </p>
+
           <h2>3. Data Export</h2>
           <p>
             The App can export ride data as CSV or GPX files. Exported files may contain location data and any title or notes you added to a ride. The Summary CSV
@@ -163,6 +176,15 @@
             backup through iOS may also restore the deleted in-app data — this is a result of iOS's backup feature,
             not the App itself. Please manage or delete backups through the relevant backup feature (such as your
             iCloud settings).
+          </p>
+
+          <h3>Ride Screen Background Photo</h3>
+          <p>
+            To delete a background photo from the App's on-device storage, open Ride Screen in the App's settings, open
+            Theme for that screen, and choose Delete Photo. The photo is also deleted when you replace it with another
+            photo, delete that screen, or uninstall the App. Deleting a ride does not delete a background photo. None of
+            these actions change or delete the original photo in your photo library. Background photos are also included
+            in the iOS device backups described above.
           </p>
 
           <h3>Apple Health and Calendar (Connected Services)</h3>
@@ -210,7 +232,7 @@
             Contact Form
           </a>
 
-          <p class="legal-date">Effective date: September 14, 2026<br />Last updated: December 23, 2026</p>
+          <p class="legal-date">Effective date: September 14, 2026<br />Last updated: December 25, 2026</p>
         </article>
       </div>
     </section>
