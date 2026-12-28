@@ -21,16 +21,6 @@
       "publishedAtLabel": "2026年12月26日"
     },
     {
-      "number": 1158,
-      "title": "Catrare Ledger 1.23.0 を公開しました",
-      "app": "ledger",
-      "appLabel": "Catrare Ledger",
-      "kind": "update",
-      "kindLabel": "アップデート",
-      "publishedAt": "2026-12-10",
-      "publishedAtLabel": "2026年12月10日"
-    },
-    {
       "number": 1097,
       "title": "2026年11月の開発状況を公開しました",
       "app": "site",
