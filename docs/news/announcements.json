@@ -11,16 +11,6 @@
       "publishedAtLabel": "2026年12月31日"
     },
     {
-      "number": 1359,
-      "title": "Ride Metrics 1.12.0 を公開しました",
-      "app": "ridemetrics",
-      "appLabel": "Ride Metrics",
-      "kind": "update",
-      "kindLabel": "アップデート",
-      "publishedAt": "2026-12-27",
-      "publishedAtLabel": "2026年12月27日"
-    },
-    {
       "number": 1357,
       "title": "Catrare Ledger 1.24.0 を公開しました",
       "app": "ledger",
