@@ -1,5 +1,5 @@
 ================================================================================
-@babel/code-frame@7.29.17 (MIT)
+@babel/code-frame@7.29.20 (MIT)
 ================================================================================
 
 --- LICENSE ---
@@ -55,7 +55,7 @@ OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION
 WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
 ================================================================================
-@babel/core@7.29.19 (MIT)
+@babel/core@7.29.21 (MIT)
 ================================================================================
 
 --- LICENSE ---
@@ -83,7 +83,7 @@ OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION
 WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
 ================================================================================
-@babel/generator@7.29.19 (MIT)
+@babel/generator@7.29.21 (MIT)
 ================================================================================
 
 --- LICENSE ---
@@ -167,7 +167,7 @@ OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION
 WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
 ================================================================================
-@babel/helper-create-class-features-plugin@7.29.18 (MIT)
+@babel/helper-create-class-features-plugin@7.29.20 (MIT)
 ================================================================================
 
 --- LICENSE ---
@@ -279,7 +279,7 @@ OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION
 WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
 ================================================================================
-@babel/helper-module-transforms@7.29.17 (MIT)
+@babel/helper-module-transforms@7.29.20 (MIT)
 ================================================================================
 
 --- LICENSE ---
@@ -419,7 +419,7 @@ OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION
 WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
 ================================================================================
-@babel/helper-string-parser@7.29.17 (MIT)
+@babel/helper-string-parser@7.29.20 (MIT)
 ================================================================================
 
 --- LICENSE ---
@@ -447,7 +447,7 @@ OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION
 WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
 ================================================================================
-@babel/helper-validator-identifier@7.29.17 (MIT)
+@babel/helper-validator-identifier@7.29.20 (MIT)
 ================================================================================
 
 --- LICENSE ---
@@ -503,7 +503,7 @@ OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION
 WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
 ================================================================================
-@babel/helpers@7.29.19 (MIT)
+@babel/helpers@7.29.20 (MIT)
 ================================================================================
 
 --- LICENSE ---
@@ -532,7 +532,7 @@ OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION
 WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
 ================================================================================
-@babel/parser@7.29.19 (MIT)
+@babel/parser@7.29.21 (MIT)
 ================================================================================
 
 --- LICENSE ---
@@ -641,7 +641,7 @@ OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION
 WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
 ================================================================================
-@babel/plugin-transform-typescript@7.29.19 (MIT)
+@babel/plugin-transform-typescript@7.29.20 (MIT)
 ================================================================================
 
 --- LICENSE ---
@@ -697,7 +697,7 @@ OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION
 WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
 ================================================================================
-@babel/runtime@8.1.7 (MIT)
+@babel/runtime@8.1.8 (MIT)
 ================================================================================
 
 --- LICENSE ---
@@ -753,7 +753,7 @@ OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION
 WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
 ================================================================================
-@babel/traverse@7.29.18 (MIT)
+@babel/traverse@7.29.20 (MIT)
 ================================================================================
 
 --- LICENSE ---
@@ -781,7 +781,7 @@ OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION
 WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
 ================================================================================
-@babel/types@7.29.18 (MIT)
+@babel/types@7.29.20 (MIT)
 ================================================================================
 
 --- LICENSE ---
@@ -809,7 +809,7 @@ OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION
 WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
 ================================================================================
-@base-ui/react@1.9.0 (MIT)
+@base-ui/react@1.10.0 (MIT)
 ================================================================================
 
 --- LICENSE ---
@@ -836,7 +836,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 ================================================================================
-@base-ui/utils@0.5.0 (MIT)
+@base-ui/utils@0.6.0 (MIT)
 ================================================================================
 
 --- LICENSE ---
@@ -946,7 +946,7 @@ OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
 OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 ================================================================================
-@floating-ui/core@1.8.0 (MIT)
+@floating-ui/core@1.8.1 (MIT)
 ================================================================================
 
 --- LICENSE ---
@@ -972,7 +972,7 @@ IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN
 CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
 ================================================================================
-@floating-ui/dom@1.8.0 (MIT)
+@floating-ui/dom@1.8.1 (MIT)
 ================================================================================
 
 --- LICENSE ---
@@ -998,7 +998,7 @@ IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN
 CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
 ================================================================================
-@floating-ui/react-dom@2.1.9 (MIT)
+@floating-ui/react-dom@2.1.10 (MIT)
 ================================================================================
 
 --- LICENSE ---
@@ -1024,7 +1024,7 @@ IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN
 CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
 ================================================================================
-@floating-ui/utils@0.2.12 (MIT)
+@floating-ui/utils@0.2.13 (MIT)
 ================================================================================
 
 --- LICENSE ---
@@ -1149,7 +1149,7 @@ FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
 OTHER DEALINGS IN THE FONT SOFTWARE.
 
 ================================================================================
-@isaacs/nonrecursive-glob-match@1.1.0 (BlueOak-1.0.0)
+@isaacs/nonrecursive-glob-match@1.1.14 (BlueOak-1.0.0)
 ================================================================================
 
 --- LICENSE.md ---
@@ -1335,7 +1335,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 ================================================================================
-@modelcontextprotocol/core@2.5.0 (Apache-2.0)
+@modelcontextprotocol/core@2.6.0 (Apache-2.0)
 ================================================================================
 
 --- LICENSE ---
@@ -1557,7 +1557,7 @@ CC-BY-4.0. See https://creativecommons.org/licenses/by/4.0/legalcode for
 the full license text.
 
 ================================================================================
-@modelcontextprotocol/server@2.5.0 (Apache-2.0)
+@modelcontextprotocol/server@2.6.0 (Apache-2.0)
 ================================================================================
 
 --- LICENSE ---
@@ -2163,7 +2163,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 ================================================================================
-@types/react@19.3.3 (MIT)
+@types/react@19.3.4 (MIT)
 ================================================================================
 
 --- LICENSE ---
@@ -2244,7 +2244,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 ================================================================================
-ajv@8.20.0 (MIT)
+ajv@8.21.0 (MIT)
 ================================================================================
 
 --- LICENSE ---
@@ -2328,7 +2328,7 @@ The above copyright notice and this permission notice shall be included in all c
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
 ================================================================================
-ast-types@0.16.3 (MIT)
+ast-types@0.16.4 (MIT)
 ================================================================================
 
 --- LICENSE ---
@@ -2410,7 +2410,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 ================================================================================
-baseline-browser-mapping@2.11.44 (Apache-2.0)
+baseline-browser-mapping@2.11.46 (Apache-2.0)
 ================================================================================
 
 --- LICENSE.txt ---
@@ -2617,7 +2617,7 @@ Apache License
    limitations under the License.
 
 ================================================================================
-brace-expansion@5.1.4 (MIT)
+brace-expansion@5.1.6 (MIT)
 ================================================================================
 
 --- LICENSE ---
@@ -2673,7 +2673,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 THE SOFTWARE.
 
 ================================================================================
-browserslist@4.29.6 (MIT)
+browserslist@4.30.0 (MIT)
 ================================================================================
 
 --- LICENSE ---
@@ -2714,7 +2714,7 @@ The above copyright notice and this permission notice shall be included in all c
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
 ================================================================================
-caniuse-lite@1.0.30001832 (CC-BY-4.0)
+caniuse-lite@1.0.30001835 (CC-BY-4.0)
 ================================================================================
 
 --- LICENSE ---
@@ -3425,7 +3425,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 ================================================================================
-code-block-writer@13.0.3 (MIT)
+code-block-writer@13.1.1 (MIT)
 ================================================================================
 
 --- LICENSE ---
@@ -4115,7 +4115,7 @@ OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
 OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 ================================================================================
-electron-to-chromium@1.5.506 (ISC)
+electron-to-chromium@1.5.515 (ISC)
 ================================================================================
 
 --- LICENSE ---
@@ -4266,7 +4266,7 @@ The above copyright notice and this permission notice shall be included in all c
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
 ================================================================================
-fast-deep-equal@3.1.3 (MIT)
+fast-deep-equal@3.1.5 (MIT)
 ================================================================================
 
 --- LICENSE ---
@@ -4356,7 +4356,7 @@ The complete list of contributors can be found at:
 - https://github.com/garycourt/uri-js/graphs/contributors
 
 ================================================================================
-fastq@1.20.3 (ISC)
+fastq@1.20.5 (ISC)
 ================================================================================
 
 --- LICENSE ---
@@ -5116,7 +5116,7 @@ OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION
 WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
 ================================================================================
-immer@11.2.14 (MIT)
+immer@11.2.26 (MIT)
 ================================================================================
 
 --- LICENSE ---
@@ -5143,7 +5143,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 ================================================================================
-ip-address@10.7.7 (MIT)
+ip-address@10.7.8 (MIT)
 ================================================================================
 
 --- LICENSE ---
@@ -5609,7 +5609,7 @@ OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION
 WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
 ================================================================================
-json-schema-traverse@1.0.0 (MIT)
+json-schema-traverse@1.1.0 (MIT)
 ================================================================================
 
 --- LICENSE ---
@@ -5823,7 +5823,7 @@ ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION, ARISING OUT OF OR
 IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
 
 ================================================================================
-lucide-react@1.91.0 (ISC)
+lucide-react@1.96.0 (ISC)
 ================================================================================
 
 --- LICENSE ---
@@ -5998,7 +5998,7 @@ The above copyright notice and this permission notice shall be included in all c
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
 ================================================================================
-minimatch@11.0.12 (BlueOak-1.0.0)
+minimatch@11.0.31 (BlueOak-1.0.0)
 ================================================================================
 
 --- LICENSE.md ---
@@ -6136,7 +6136,7 @@ IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN
 CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
 ================================================================================
-node-releases@2.0.69 (MIT)
+node-releases@2.0.71 (MIT)
 ================================================================================
 
 --- LICENSE ---
@@ -6693,7 +6693,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 ================================================================================
-react-router-dom@7.18.7 (MIT)
+react-router-dom@7.18.8 (MIT)
 ================================================================================
 
 --- LICENSE.md ---
@@ -6722,7 +6722,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 ================================================================================
-react-router@7.18.7 (MIT)
+react-router@7.18.8 (MIT)
 ================================================================================
 
 --- LICENSE.md ---
@@ -6831,7 +6831,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 THE SOFTWARE.
 
 ================================================================================
-reselect@5.3.0 (MIT)
+reselect@5.4.0 (MIT)
 ================================================================================
 
 --- LICENSE ---
@@ -7428,7 +7428,7 @@ The above copyright notice and this permission notice shall be included in all c
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
 ================================================================================
-systeminformation@5.33.34 (MIT)
+systeminformation@5.33.44 (MIT)
 ================================================================================
 
 --- LICENSE ---
@@ -7616,7 +7616,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 ================================================================================
-tslib@2.8.1 (0BSD)
+tslib@2.9.1 (0BSD)
 ================================================================================
 
 --- LICENSE.txt ---
@@ -7634,7 +7634,7 @@ OTHER TORTIOUS ACTION, ARISING OUT OF OR IN CONNECTION WITH THE USE OR
 PERFORMANCE OF THIS SOFTWARE.
 
 ================================================================================
-tw-animate-css@1.4.0 (MIT)
+tw-animate-css@1.5.0 (MIT)
 ================================================================================
 
 --- LICENSE ---
@@ -7888,7 +7888,7 @@ IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN
 CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
 ================================================================================
-update-browserslist-db@1.4.0 (MIT)
+update-browserslist-db@1.4.1 (MIT)
 ================================================================================
 
 --- LICENSE ---
@@ -8118,7 +8118,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 ================================================================================
-zustand@5.1.0 (MIT)
+zustand@5.1.1 (MIT)
 ================================================================================
 
 --- LICENSE ---
