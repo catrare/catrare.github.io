@@ -31,16 +31,6 @@
       "publishedAtLabel": "2026年12月31日"
     },
     {
-      "number": 1357,
-      "title": "Catrare Ledger 1.24.0 を公開しました",
-      "app": "ledger",
-      "appLabel": "Catrare Ledger",
-      "kind": "update",
-      "kindLabel": "アップデート",
-      "publishedAt": "2026-12-26",
-      "publishedAtLabel": "2026年12月26日"
-    },
-    {
       "number": 1097,
       "title": "2026年11月の開発状況を公開しました",
       "app": "site",
@@ -49,26 +39,6 @@
       "kindLabel": "お知らせ",
       "publishedAt": "2026-12-02",
       "publishedAtLabel": "2026年12月2日"
-    },
-    {
-      "number": 1094,
-      "title": "Catrare Workbill 1.14.1 を公開しました",
-      "app": "workbill",
-      "appLabel": "Catrare Workbill",
-      "kind": "update",
-      "kindLabel": "アップデート",
-      "publishedAt": "2026-12-02",
-      "publishedAtLabel": "2026年12月2日"
-    },
-    {
-      "number": 1089,
-      "title": "Catrare Deduct 1.8.3 を公開しました",
-      "app": "deduct",
-      "appLabel": "Catrare Deduct",
-      "kind": "update",
-      "kindLabel": "アップデート",
-      "publishedAt": "2026-12-01",
-      "publishedAtLabel": "2026年12月1日"
     },
     {
       "number": 975,
