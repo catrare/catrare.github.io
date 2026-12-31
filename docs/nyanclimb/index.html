@@ -20,42 +20,59 @@
   <meta property="og:locale" content="ja_JP" />
   <meta name="twitter:card" content="summary_large_image" />
 
-  <link rel="stylesheet" href="../assets/style.css" />
+  <script src="../assets/home-init.js"></script>
+  <link rel="stylesheet" href="../assets/site.css?v=20261231" />
+  <link rel="stylesheet" href="../assets/style.css?v=20261231" />
   <link rel="icon" type="image/png" href="../assets/favicon.png" />
   <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png" />
 </head>
 
 <body>
-  <header>
-    <div class="container header-inner">
-      <a href="../" class="brand" aria-label="カトレアテック ホーム">
-        <img src="../assets/favicon.png" alt="カトレアテック ロゴ" />
-        <span class="brand-text">
+  <a class="ct-skip-link" href="#main">本文へ移動</a>
+
+  <header class="ct-header" id="top">
+    <div class="ct-container ct-header-inner">
+      <a href="../" class="ct-brand">
+        <img src="../assets/favicon.png" alt="" width="38" height="38" />
+        <span class="ct-brand-text">
           <span>カトレアテック</span>
           <span>Catrare Tech</span>
         </span>
       </a>
 
-      <div class="nav-wrap">
-        <nav>
-          <a href="../">トップへ戻る</a>
-          <a href="support/">サポート</a>
-          <a href="privacy/">プライバシー</a>
-        </nav>
-      </div>
+      <button class="ct-nav-toggle" type="button" aria-controls="ct-nav" aria-expanded="false">
+        <span class="ct-nav-toggle-icon" aria-hidden="true"></span>
+        <span class="ct-visually-hidden">メニュー</span>
+      </button>
+
+      <nav class="ct-nav" id="ct-nav" aria-label="メイン">
+        <a href="../#services">サービス</a>
+        <a href="../#works">担当実績</a>
+        <a href="../#about">プロフィール</a>
+        <a href="../#products">プロダクト</a>
+        <a class="ct-nav-cta" href="../#contact">お問い合わせ</a>
+      </nav>
     </div>
   </header>
 
-  <main>
+  <nav class="page-nav" aria-label="ページのメニュー">
+    <div class="container">
+      <a href="../">トップへ戻る</a>
+      <a href="support/">サポート</a>
+      <a href="privacy/">プライバシー</a>
+    </div>
+  </nav>
+
+  <main id="main">
     <section class="hero app-hero">
       <div class="container app-hero-grid">
         <img class="app-icon" src="assets/app-icon.png" alt="にゃんくらいむ アプリアイコン" width="148" height="148" />
         <div>
-          <p class="eyebrow">iPhone Game</p>
+          <p class="eyebrow" lang="en" aria-hidden="true">iPhone Game</p>
           <h1>にゃんくらいむ</h1>
           <p class="lead">iPhoneを傾けて猫を操作し、床から床へ跳び移りながら月を目指す、縦スクロールのジャンプアクションゲームです。無料で遊べます（広告表示あり）。</p>
 
-          <div class="buttons buttons-center-narrow">
+          <div class="buttons">
             <a class="app-store-badge" href="https://apps.apple.com/jp/app/id6809079250" target="_blank" rel="noopener noreferrer"><img src="../assets/badges/app-store-badge-ja.svg" alt="App Storeからダウンロード" width="131" height="48" /></a>
             <a class="button button-secondary" href="support/">あそびかた・サポート</a>
           </div>
@@ -66,8 +83,8 @@
     <section id="features">
       <div class="container">
         <div class="section-title">
-          <h2>Features</h2>
-          <p>傾けるだけのかんたん操作で、家から月まで登っていきます。</p>
+          <p class="section-label" lang="en" aria-hidden="true">Features</p>
+          <h2 class="section-heading">傾けるだけのかんたん操作で、家から月まで登っていきます。</h2>
         </div>
 
         <div class="features">
@@ -107,8 +124,8 @@
     <section id="stages">
       <div class="container">
         <div class="section-title">
-          <h2>Stages</h2>
-          <p>下から順に、9つのステージを登っていきます。</p>
+          <p class="section-label" lang="en" aria-hidden="true">Stages</p>
+          <h2 class="section-heading">下から順に、9つのステージを登っていきます。</h2>
         </div>
 
         <ol class="stage-grid">
@@ -155,8 +172,8 @@
     <section id="screenshots">
       <div class="container">
         <div class="section-title">
-          <h2>Screenshots</h2>
-          <p>プレイ中の画面です。</p>
+          <p class="section-label" lang="en" aria-hidden="true">Screenshots</p>
+          <h2 class="section-heading">プレイ中の画面です。</h2>
         </div>
 
         <div class="screenshots screenshots-portrait">
@@ -190,13 +207,24 @@
     </section>
   </main>
 
-  <footer>
-    <div class="container footer-inner">
-      <span>© Catrare Tech</span>
-      <span>にゃんくらいむ</span>
-      <span><a href="support/">サポート</a></span>
-      <span><a href="privacy/">プライバシーポリシー</a></span>
+  <footer class="ct-footer">
+    <div class="ct-container ct-footer-inner">
+      <a href="../" class="ct-brand">
+        <img src="../assets/favicon.png" alt="" width="30" height="30" />
+        <span class="ct-brand-text">
+          <span>カトレアテック</span>
+          <span>Catrare Tech</span>
+        </span>
+      </a>
+      <div class="ct-footer-links">
+        <a href="support/">サポート</a>
+        <a href="privacy/">プライバシーポリシー</a>
+        <a href="../news/">お知らせ一覧</a>
+        <a href="../devlog/">開発状況</a>
+      </div>
+      <span class="ct-footer-copy">© Catrare Tech</span>
     </div>
   </footer>
+  <script src="../assets/home.js" defer></script>
 </body>
 </html>

@@ -20,34 +20,51 @@
   <meta property="og:locale" content="ja_JP" />
   <meta name="twitter:card" content="summary_large_image" />
 
-  <link rel="stylesheet" href="../../assets/style.css" />
+  <script src="../../assets/home-init.js"></script>
+  <link rel="stylesheet" href="../../assets/site.css?v=20261231" />
+  <link rel="stylesheet" href="../../assets/style.css?v=20261231" />
   <link rel="icon" type="image/png" href="../../assets/favicon.png" />
   <link rel="apple-touch-icon" href="../../assets/apple-touch-icon.png" />
 </head>
 
 <body>
-  <header>
-    <div class="container header-inner">
-      <a href="../../" class="brand" aria-label="カトレアテック ホーム">
-        <img src="../../assets/favicon.png" alt="カトレアテック ロゴ" />
-        <span class="brand-text">
+  <a class="ct-skip-link" href="#main">本文へ移動</a>
+
+  <header class="ct-header" id="top">
+    <div class="ct-container ct-header-inner">
+      <a href="../../" class="ct-brand">
+        <img src="../../assets/favicon.png" alt="" width="38" height="38" />
+        <span class="ct-brand-text">
           <span>カトレアテック</span>
           <span>Catrare Tech</span>
         </span>
       </a>
 
-      <div class="nav-wrap">
-        <nav>
-          <a href="../../">トップへ戻る</a>
-        </nav>
-      </div>
+      <button class="ct-nav-toggle" type="button" aria-controls="ct-nav" aria-expanded="false">
+        <span class="ct-nav-toggle-icon" aria-hidden="true"></span>
+        <span class="ct-visually-hidden">メニュー</span>
+      </button>
+
+      <nav class="ct-nav" id="ct-nav" aria-label="メイン">
+        <a href="../../#services">サービス</a>
+        <a href="../../#works">担当実績</a>
+        <a href="../../#about">プロフィール</a>
+        <a href="../../#products">プロダクト</a>
+        <a class="ct-nav-cta" href="../../#contact">お問い合わせ</a>
+      </nav>
     </div>
   </header>
 
-  <main>
+  <nav class="page-nav" aria-label="ページのメニュー">
+    <div class="container">
+      <a href="../../">トップへ戻る</a>
+    </div>
+  </nav>
+
+  <main id="main">
     <section class="hero legal-hero">
       <div class="container">
-        <p class="eyebrow">Privacy Policy</p>
+        <p class="eyebrow" lang="en" aria-hidden="true">Privacy Policy</p>
         <h1>にゃんくらいむ<br />プライバシーポリシー</h1>
         <p class="lead">
           カトレアテック（以下「当方」）が提供するiOSアプリ「にゃんくらいむ」（以下「本アプリ」）における、
@@ -58,8 +75,22 @@
 
     <section class="legal-page">
       <div class="container legal-body">
+        <nav class="toc" aria-label="目次">
+          <p class="toc-title">目次</p>
+          <ul>
+            <li><a href="#section-1">1. 基本方針</a></li>
+            <li><a href="#section-2">2. 端末内に保存する情報と利用目的</a></li>
+            <li><a href="#section-3">3. 広告の配信について（Google AdMob）</a></li>
+            <li><a href="#section-4">4. 同意の管理（Google User Messaging Platform）</a></li>
+            <li><a href="#section-5">5. トラッキングの許可（App Tracking Transparency）</a></li>
+            <li><a href="#section-6">6. 第三者提供・外部への送信</a></li>
+            <li><a href="#section-7">7. データの削除</a></li>
+            <li><a href="#section-8">8. 本ポリシーの変更</a></li>
+            <li><a href="#section-9">9. お問い合わせ</a></li>
+          </ul>
+        </nav>
         <article>
-          <h2>1. 基本方針</h2>
+          <h2 id="section-1">1. 基本方針</h2>
           <p>
             本アプリは、猫がジャンプで床を登り月を目指すゲームです。ハイスコアや設定などのゲームデータは<strong>本アプリを利用する端末内にのみ保存</strong>され、
             当方が運営するサーバーへ送信することはありません。本アプリにはアカウント登録・ログイン機能はなく、氏名・メールアドレス・電話番号などの情報は取得しません。
@@ -70,7 +101,7 @@
             そのため、広告の配信に必要な範囲で、端末に関する情報がGoogle社へ送信されます。詳細は3節から6節を参照してください。
           </p>
 
-          <h2>2. 端末内に保存する情報と利用目的</h2>
+          <h2 id="section-2">2. 端末内に保存する情報と利用目的</h2>
           <p>
             次の情報を、端末内の本アプリの保存領域に保存します。いずれも当方サーバーへは送信されず、広告事業者等の第三者へも送信しません。
           </p>
@@ -83,7 +114,7 @@
             プレイ中の操作内容・プレイ時間・スコアの詳細などは、本アプリ自身は記録せず、当方へも送信しません。
           </p>
 
-          <h2>3. 広告の配信について（Google AdMob）</h2>
+          <h2 id="section-3">3. 広告の配信について（Google AdMob）</h2>
           <p>
             本アプリは、ゲームオーバー後に広告を視聴してコンティニューできる「リワード広告」と、アプリの起動時に表示される「起動時広告」を、Google社のAdMobを通じて表示します。
             広告の配信・表示・不正防止・効果測定・分析のため、Google社の広告SDKは、Google社の仕様に従い、次のような情報を取得し、Google社へ送信することがあります。
@@ -111,7 +142,7 @@
             <li><a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">Google のサービスを使用するサイトやアプリからの情報の Google による使用</a></li>
           </ul>
 
-          <h2>4. 同意の管理（Google User Messaging Platform）</h2>
+          <h2 id="section-4">4. 同意の管理（Google User Messaging Platform）</h2>
           <p>
             欧州経済領域（EEA）・英国・スイスなど、広告に関する同意の取得が法令で求められる地域では、本アプリは起動時にGoogle社の同意管理サービスを通じて同意の確認を行い、同意の内容に従って広告を配信します。
             同意が得られていない間は、広告の読み込みを行いません。なお、同意の確認・管理のため、Google社の同意管理サービスは、端末の大まかな地域、同意フォームの表示・操作の状況、動作性能に関する情報を扱うことがあります。
@@ -120,7 +151,7 @@
             これらの地域で、Google社の同意管理サービスが同意の見直しを必要と判定した場合は、本アプリの設定画面に「プライバシー選択」が表示され、同意の内容を確認・変更できます。そう判定されない場合や、日本などそれ以外の地域では表示されません。
           </p>
 
-          <h2>5. トラッキングの許可（App Tracking Transparency）</h2>
+          <h2 id="section-5">5. トラッキングの許可（App Tracking Transparency）</h2>
           <p>
             本アプリは、広告ID（IDFA）を用いて広告のパーソナライズ等を行うため、初回の広告表示の前にiOSの「トラッキング」の許可をお願いするダイアログを表示することがあります。
           </p>
@@ -132,7 +163,7 @@
             許可の設定は、iOSの「設定」アプリ（設定 &gt; プライバシーとセキュリティ &gt; トラッキング）からいつでも変更できます。
           </p>
 
-          <h2>6. 第三者提供・外部への送信</h2>
+          <h2 id="section-6">6. 第三者提供・外部への送信</h2>
           <p>
             本アプリは、広告の配信のため、3節に記載した情報を次の事業者へ送信します。
           </p>
@@ -145,20 +176,20 @@
             上記のほか、当方は、本アプリを通じて取得した情報を第三者へ提供・販売することはありません。
           </p>
 
-          <h2>7. データの削除</h2>
+          <h2 id="section-7">7. データの削除</h2>
           <ul>
             <li>ハイスコア: 本アプリの設定画面の「ハイスコアをリセット」から削除できます。削除後は元に戻せません。</li>
             <li>端末内のすべてのデータ: 本アプリを端末から削除（アンインストール）すると、端末内に保存されていたデータは失われます。ただし、iOSの標準的な端末バックアップ（iCloudバックアップやパソコンへのバックアップ）が残っている場合、そのバックアップをiOSの機能で復元するとデータも復元されることがあります。バックアップの管理・削除は、ご利用のバックアップ機能から行ってください。</li>
             <li>Google社が保有する情報: 当方では削除できません。Google社のプライバシーポリシーに従って管理されます（3節）。</li>
           </ul>
 
-          <h2>8. 本ポリシーの変更</h2>
+          <h2 id="section-8">8. 本ポリシーの変更</h2>
           <p>
             本アプリの機能追加・変更（ゲーム内課金やオンライン機能の追加など）や、利用する広告サービスの変更に伴い、本ポリシーの内容を変更することがあります。
             重要な変更を行う場合は、本ページの内容を更新してお知らせします。
           </p>
 
-          <h2>9. お問い合わせ</h2>
+          <h2 id="section-9">9. お問い合わせ</h2>
           <p>
             本ポリシーおよび本アプリの個人情報の取り扱いに関するお問い合わせは、以下のフォームよりご連絡ください。
           </p>
@@ -173,11 +204,23 @@
     </section>
   </main>
 
-  <footer>
-    <div class="container footer-inner">
-      <span>© Catrare Tech</span>
-      <span>System Development / Operation / Data / AI</span>
+  <footer class="ct-footer">
+    <div class="ct-container ct-footer-inner">
+      <a href="../../" class="ct-brand">
+        <img src="../../assets/favicon.png" alt="" width="30" height="30" />
+        <span class="ct-brand-text">
+          <span>カトレアテック</span>
+          <span>Catrare Tech</span>
+        </span>
+      </a>
+      <div class="ct-footer-links">
+        <a href="../../privacy/">プライバシーポリシー</a>
+        <a href="../../news/">お知らせ一覧</a>
+        <a href="../../devlog/">開発状況</a>
+      </div>
+      <span class="ct-footer-copy">© Catrare Tech</span>
     </div>
   </footer>
+  <script src="../../assets/home.js" defer></script>
 </body>
 </html>

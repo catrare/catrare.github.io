@@ -1,6 +1,15 @@
 # catrare.github.io
 カトレアテックHP用
 
+## ページの共通部分とCSS
+
+- `docs/assets/site.css`: 全ページ共通（配色・ヘッダー・メニュー・見出し・ボタン・フッター）
+- `docs/assets/home.css`: トップ・担当実績・自社プロダクト・開発状況（開発状況は `devlog.css` も読み込む）
+- `docs/assets/style.css`: 製品紹介・サポート・プライバシーポリシー・お知らせ一覧
+- ヘッダー・フッターのHTMLは各ページに書いてある。項目を変えるときは全ページをそろえる
+- `docs/news/` は `catrare/catrare` の `packages/site-tools` が生成するので、ここで直接編集しない。ヘッダー・フッターを変えるときは生成側（`renderIndexHtml.ts`）も変える
+- CSS・`news.js` を変えたら、読み込む側の `?v=YYYYMMDD` も更新する（ブラウザに残った古いCSSで表示が崩れるのを防ぐ。お知らせ一覧は生成側の `ASSET_VERSION`、`style.css` の先頭の `@import` も同じ）
+
 ## プライバシーポリシーの保守メモ
 
 アプリごとのプライバシーポリシー（`docs/<アプリ名>/privacy/`）は、アプリが実際に保存・送信する情報と一致させる。次の場合は、該当アプリのポリシーを見直す。
