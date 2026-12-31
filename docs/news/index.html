@@ -8,32 +8,46 @@
   <title>お知らせ | カトレアテック</title>
   <meta name="description" content="カトレアテックの各アプリのリリース情報やお知らせを掲載しています。" />
 
-  <link rel="stylesheet" href="../assets/style.css" />
+  <script src="../assets/home-init.js"></script>
+  <link rel="stylesheet" href="../assets/site.css?v=20261231" />
+  <link rel="stylesheet" href="../assets/style.css?v=20261231" />
   <link rel="icon" type="image/png" href="../assets/favicon.png" />
   <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png" />
 </head>
 
 <body>
-  <header>
-    <div class="container header-inner">
-      <a href="../" class="brand" aria-label="カトレアテック ホーム">
-        <img src="../assets/favicon.png" alt="カトレアテック ロゴ" />
-        <span class="brand-text">
+  <a class="ct-skip-link" href="#main">本文へ移動</a>
+
+  <header class="ct-header" id="top">
+    <div class="ct-container ct-header-inner">
+      <a href="../" class="ct-brand">
+        <img src="../assets/favicon.png" alt="" width="38" height="38" />
+        <span class="ct-brand-text">
           <span>カトレアテック</span>
           <span>Catrare Tech</span>
         </span>
       </a>
 
-      <nav>
-        <a href="../">トップへ戻る</a>
+      <button class="ct-nav-toggle" type="button" aria-controls="ct-nav" aria-expanded="false">
+        <span class="ct-nav-toggle-icon" aria-hidden="true"></span>
+        <span class="ct-visually-hidden">メニュー</span>
+      </button>
+
+      <nav class="ct-nav" id="ct-nav" aria-label="メイン">
+        <a href="../#services">サービス</a>
+        <a href="../#works">担当実績</a>
+        <a href="../#about">プロフィール</a>
+        <a href="../#products">プロダクト</a>
+        <a class="ct-nav-cta" href="../#contact">お問い合わせ</a>
       </nav>
     </div>
   </header>
 
-  <main>
+  <main id="main">
     <section class="hero legal-hero">
       <div class="container">
-        <p class="eyebrow">News</p>
+        <p class="ct-breadcrumb"><a href="../">トップ</a> ／ お知らせ</p>
+        <p class="eyebrow" lang="en" aria-hidden="true">News</p>
         <h1>お知らせ</h1>
         <p class="lead">
           カトレアテックの各アプリのリリース情報やお知らせを掲載しています。
@@ -65,19 +79,6 @@
         <h2 class="news-title">Catrare Workbill 1.15.0 を公開しました</h2>
         <div class="news-body">
 <p>Catrare Workbill をバージョン 1.15.0 に更新しました。</p>
-<p>次回アクセス時に自動的に新しいバージョンが読み込まれます。反映されない場合はページを再読み込みしてください。</p>
-
-        </div>
-      </article>
-      <article class="news-item" id="n1397">
-        <p class="news-meta">
-          <time datetime="2026-12-31">2026年12月31日</time>
-          ・ <span class="news-app"><a href="../ledger/">Catrare Ledger</a></span>
-          ・ <span class="news-kind">アップデート</span>
-        </p>
-        <h2 class="news-title">Catrare Ledger 1.25.0 を公開しました</h2>
-        <div class="news-body">
-<p>Catrare Ledger をバージョン 1.25.0 に更新しました。</p>
 <p>次回アクセス時に自動的に新しいバージョンが読み込まれます。反映されない場合はページを再読み込みしてください。</p>
 
         </div>
@@ -243,11 +244,23 @@ App Store: <a href="https://apps.apple.com/jp/app/id6809079250" target="_blank" 
     </section>
   </main>
 
-  <footer>
-    <div class="container footer-inner">
-      <span>© Catrare Tech</span>
-      <span>System Development / Operation / Data / AI</span>
+  <footer class="ct-footer">
+    <div class="ct-container ct-footer-inner">
+      <a href="../" class="ct-brand">
+        <img src="../assets/favicon.png" alt="" width="30" height="30" />
+        <span class="ct-brand-text">
+          <span>カトレアテック</span>
+          <span>Catrare Tech</span>
+        </span>
+      </a>
+      <div class="ct-footer-links">
+        <a href="../privacy/">プライバシーポリシー</a>
+        <a href="../news/">お知らせ一覧</a>
+        <a href="../devlog/">開発状況</a>
+      </div>
+      <span class="ct-footer-copy">© Catrare Tech</span>
     </div>
   </footer>
+  <script src="../assets/home.js" defer></script>
 </body>
 </html>
