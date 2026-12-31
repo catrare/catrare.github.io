@@ -21,7 +21,8 @@
   <meta name="twitter:card" content="summary_large_image" />
 
   <script src="../assets/home-init.js"></script>
-  <link rel="stylesheet" href="../assets/home.css" />
+  <link rel="stylesheet" href="../assets/site.css?v=20261231" />
+  <link rel="stylesheet" href="../assets/home.css?v=20261231" />
   <link rel="icon" type="image/png" href="../assets/favicon.png" />
   <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png" />
 </head>
@@ -32,7 +33,7 @@
   <header class="ct-header" id="top">
     <div class="ct-container ct-header-inner">
       <a href="../" class="ct-brand">
-        <img src="../assets/favicon.png" alt="" width="40" height="40" />
+        <img src="../assets/favicon.png" alt="" width="38" height="38" />
         <span class="ct-brand-text">
           <span>カトレアテック</span>
           <span>Catrare Tech</span>
@@ -41,7 +42,7 @@
 
       <button class="ct-nav-toggle" type="button" aria-controls="ct-nav" aria-expanded="false">
         <span class="ct-nav-toggle-icon" aria-hidden="true"></span>
-        メニュー
+        <span class="ct-visually-hidden">メニュー</span>
       </button>
 
       <nav class="ct-nav" id="ct-nav" aria-label="メイン">
@@ -58,15 +59,42 @@
     <section class="ct-page-hero">
       <div class="ct-container">
         <p class="ct-breadcrumb"><a href="../">トップ</a> ／ 担当実績</p>
+        <p class="ct-label" lang="en" aria-hidden="true">Works</p>
         <h1>担当実績</h1>
         <p class="ct-page-lead">これまでに担当した開発・運用の一例をご紹介します。</p>
-        <p class="ct-works-note">以下は、会社員時代に担当した業務の一部です。</p>
+        <p class="ct-page-note">以下は、会社員時代に担当した業務の一部です。</p>
+        <ul class="ct-rows">
+          <li>
+            <a href="#ai-tools">
+              <span class="ct-row-date">2026年</span>
+              <span class="ct-row-title">AIを活用した業務支援ツールの開発</span>
+            </a>
+          </li>
+          <li>
+            <a href="#system-data-planning">
+              <span class="ct-row-date">2026年</span>
+              <span class="ct-row-title">システム・データの構想策定支援</span>
+            </a>
+          </li>
+          <li>
+            <a href="#ad-data">
+              <span class="ct-row-date">2025年〜2026年</span>
+              <span class="ct-row-title">広告データソリューションの開発</span>
+            </a>
+          </li>
+          <li>
+            <a href="#live-streaming">
+              <span class="ct-row-date">2019年〜2025年</span>
+              <span class="ct-row-title">ライブ動画配信基盤の再構築・運用</span>
+            </a>
+          </li>
+        </ul>
       </div>
     </section>
 
-    <section class="ct-section ct-works-page">
+    <section>
       <div class="ct-container">
-        <div class="ct-works">
+        <div>
           <article class="ct-work" id="ai-tools">
             <p class="ct-work-label">会社員時代の担当実績</p>
             <h2>AIを活用した業務支援ツールの開発</h2>
@@ -201,7 +229,7 @@
           </article>
         </div>
 
-        <div class="ct-works-footer">
+        <div class="ct-page-end">
           <p>システム開発や運用改善、データ・AIの業務活用のご相談は、トップページのお問い合わせ欄からどうぞ。</p>
           <div class="ct-buttons">
             <a class="ct-button ct-button-primary" href="../#contact">お問い合わせ欄へ</a>
@@ -214,12 +242,19 @@
 
   <footer class="ct-footer">
     <div class="ct-container ct-footer-inner">
-      <span>© Catrare Tech</span>
-      <span class="ct-footer-links">
+      <a href="../" class="ct-brand">
+        <img src="../assets/favicon.png" alt="" width="30" height="30" />
+        <span class="ct-brand-text">
+          <span>カトレアテック</span>
+          <span>Catrare Tech</span>
+        </span>
+      </a>
+      <div class="ct-footer-links">
         <a href="../privacy/">プライバシーポリシー</a>
         <a href="../news/">お知らせ一覧</a>
         <a href="../devlog/">開発状況</a>
-      </span>
+      </div>
+      <span class="ct-footer-copy">© Catrare Tech</span>
     </div>
   </footer>
   <script src="../assets/home.js" defer></script>

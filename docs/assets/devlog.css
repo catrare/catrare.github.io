@@ -1,4 +1,4 @@
-/* 開発状況ページ（devlog/。issue #816）専用。home.css の後に読み込む */
+/* 開発状況ページ（devlog/）専用。home.css の後に読み込む */
 .ct-devlog-shots {
   display: grid;
   grid-template-columns: minmax(0, 1fr);
@@ -25,7 +25,7 @@
   margin: 0;
   overflow: hidden;
   border: 1px solid var(--ct-color-border);
-  border-radius: 8px;
+  border-radius: 4px;
   background: var(--ct-color-surface);
 }
 

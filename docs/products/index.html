@@ -21,7 +21,8 @@
   <meta name="twitter:card" content="summary_large_image" />
 
   <script src="../assets/home-init.js"></script>
-  <link rel="stylesheet" href="../assets/home.css" />
+  <link rel="stylesheet" href="../assets/site.css?v=20261231" />
+  <link rel="stylesheet" href="../assets/home.css?v=20261231" />
   <link rel="icon" type="image/png" href="../assets/favicon.png" />
   <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png" />
 </head>
@@ -32,7 +33,7 @@
   <header class="ct-header" id="top">
     <div class="ct-container ct-header-inner">
       <a href="../" class="ct-brand">
-        <img src="../assets/favicon.png" alt="" width="40" height="40" />
+        <img src="../assets/favicon.png" alt="" width="38" height="38" />
         <span class="ct-brand-text">
           <span>カトレアテック</span>
           <span>Catrare Tech</span>
@@ -41,7 +42,7 @@
 
       <button class="ct-nav-toggle" type="button" aria-controls="ct-nav" aria-expanded="false">
         <span class="ct-nav-toggle-icon" aria-hidden="true"></span>
-        メニュー
+        <span class="ct-visually-hidden">メニュー</span>
       </button>
 
       <nav class="ct-nav" id="ct-nav" aria-label="メイン">
@@ -58,21 +59,27 @@
     <section class="ct-page-hero">
       <div class="ct-container">
         <p class="ct-breadcrumb"><a href="../">トップ</a> ／ 自社プロダクト</p>
+        <p class="ct-label" lang="en" aria-hidden="true">Products</p>
         <h1>自社プロダクト</h1>
         <p class="ct-page-lead">日々の業務や暮らしの中の課題から、自社プロダクトの開発にも取り組んでいます。</p>
+        <nav class="ct-page-jump" aria-label="プロダクトの種類">
+          <a class="ct-text-link" href="#web">Webアプリ</a>
+          <a class="ct-text-link" href="#ios">iOSアプリ</a>
+          <a class="ct-text-link" href="#line">LINEスタンプ</a>
+        </nav>
       </div>
     </section>
 
-    <section class="ct-section ct-works-page">
+    <section>
       <div class="ct-container">
-        <h2 class="ct-products-category">Webアプリ</h2>
-        <div class="ct-products-grid">
-          <article class="ct-product-card" id="ledger">
+        <h2 class="ct-products-category" id="web">Webアプリ</h2>
+        <div>
+          <article class="ct-product-row" id="ledger">
             <div class="ct-product-visual">
               <img src="../ledger/assets/screenshots/01-dashboard.webp" alt="LEDGERのダッシュボード画面" width="1600" height="2256" loading="lazy" />
             </div>
-            <div class="ct-product-body">
-              <p class="ct-product-eyebrow">会計・帳簿管理ツール</p>
+            <div>
+              <p class="ct-product-kind">会計・帳簿管理ツール</p>
               <h3>LEDGER（帳簿システム）</h3>
               <p class="ct-product-desc">
                 日々の取引や帳簿の管理を支える、個人事業主向けのツールです。無料でブラウザから使え、データは端末内に保存されます。
@@ -85,12 +92,12 @@
             </div>
           </article>
 
-          <article class="ct-product-card" id="workbill">
+          <article class="ct-product-row" id="workbill">
             <div class="ct-product-visual">
               <img src="../workbill/assets/screenshots/01-dashboard.webp" alt="WORKBILLのダッシュボード画面" width="1600" height="1460" loading="lazy" />
             </div>
-            <div class="ct-product-body">
-              <p class="ct-product-eyebrow">稼働報告・請求書作成ツール</p>
+            <div>
+              <p class="ct-product-kind">稼働報告・請求書作成ツール</p>
               <h3>WORKBILL（稼働報告・請求書）</h3>
               <p class="ct-product-desc">
                 稼働内容の整理から報告書・請求書の作成までを支える、フリーランス向けのツールです。無料でブラウザから使え、データは端末内に保存されます。
@@ -103,12 +110,12 @@
             </div>
           </article>
 
-          <article class="ct-product-card" id="deduct">
+          <article class="ct-product-row" id="deduct">
             <div class="ct-product-visual">
               <img src="../deduct/assets/screenshots/01-dashboard.webp" alt="DEDUCTのダッシュボード画面" width="1600" height="1640" loading="lazy" />
             </div>
-            <div class="ct-product-body">
-              <p class="ct-product-eyebrow">確定申告準備ツール</p>
+            <div>
+              <p class="ct-product-kind">確定申告準備ツール</p>
               <h3>DEDUCT（確定申告準備）</h3>
               <p class="ct-product-desc">
                 源泉徴収票・保険料・医療費・ふるさと納税・家族の情報を年間を通して整理し、控除と還付の見込みを確認しながら確定申告の準備を進める、個人・個人事業主向けのツールです。無料でブラウザから使え、データは端末内に保存されます。
@@ -122,14 +129,14 @@
           </article>
         </div>
 
-        <h2 class="ct-products-category">iOSアプリ</h2>
-        <div class="ct-products-grid">
-          <article class="ct-product-card" id="ridemetrics">
-            <div class="ct-product-visual ct-product-visual-icon ct-product-visual-ridemetrics">
+        <h2 class="ct-products-category" id="ios">iOSアプリ</h2>
+        <div>
+          <article class="ct-product-row" id="ridemetrics">
+            <div class="ct-product-visual ct-product-visual-icon">
               <img src="../ridemetrics/assets/app-icon.png" alt="Ride Metrics アプリアイコン" width="240" height="240" loading="lazy" />
             </div>
-            <div class="ct-product-body">
-              <p class="ct-product-eyebrow">自転車ライド計測</p>
+            <div>
+              <p class="ct-product-kind">自転車ライド計測</p>
               <h3>Ride Metrics</h3>
               <p class="ct-product-desc">
                 自転車ライドの走行ルート・速度・距離を記録・計測するiPhoneアプリです。計測データは端末内に保存されます。
@@ -138,17 +145,17 @@
               <div class="ct-buttons">
                 <a class="ct-button ct-button-primary" href="../ridemetrics/">詳しく見る</a>
                 <a class="ct-button ct-button-secondary" href="https://apps.apple.com/jp/app/id6809061164" target="_blank" rel="noopener noreferrer">App Storeで見る</a>
-                <a class="ct-button ct-button-secondary" href="../ridemetrics/privacy/">プライバシーポリシー</a>
+                <a class="ct-text-link" href="../ridemetrics/privacy/">プライバシーポリシー</a>
               </div>
             </div>
           </article>
 
-          <article class="ct-product-card" id="nyanclimb">
+          <article class="ct-product-row" id="nyanclimb">
             <div class="ct-product-visual ct-product-visual-icon ct-product-visual-nyanclimb">
               <img src="../nyanclimb/assets/app-icon.png" alt="にゃんくらいむ アプリアイコン" width="240" height="240" loading="lazy" />
             </div>
-            <div class="ct-product-body">
-              <p class="ct-product-eyebrow">ジャンプアクションゲーム</p>
+            <div>
+              <p class="ct-product-kind">ジャンプアクションゲーム</p>
               <h3>にゃんくらいむ</h3>
               <p class="ct-product-desc">
                 iPhoneを傾けて猫を操作し、床を飛び移りながら上へ登り続ける縦スクロールのジャンプアクションゲームです。無料で遊べます（広告表示あり）。
@@ -157,20 +164,20 @@
               <div class="ct-buttons">
                 <a class="ct-button ct-button-primary" href="../nyanclimb/">詳しく見る</a>
                 <a class="ct-button ct-button-secondary" href="https://apps.apple.com/jp/app/id6809079250" target="_blank" rel="noopener noreferrer">App Storeで見る</a>
-                <a class="ct-button ct-button-secondary" href="../nyanclimb/privacy/">プライバシーポリシー</a>
+                <a class="ct-text-link" href="../nyanclimb/privacy/">プライバシーポリシー</a>
               </div>
             </div>
           </article>
         </div>
 
-        <h2 class="ct-products-category">LINEスタンプ</h2>
-        <div class="ct-products-grid">
-          <article class="ct-product-card" id="line-sticker">
-            <div class="ct-product-visual ct-product-visual-icon ct-product-visual-sticker ct-product-visual-line">
+        <h2 class="ct-products-category" id="line">LINEスタンプ</h2>
+        <div>
+          <article class="ct-product-row" id="line-sticker">
+            <div class="ct-product-visual ct-product-visual-icon ct-product-visual-sticker">
               <img src="../assets/products/line-sticker.png" alt="ミヌエット風もふもふ猫スタンプ v2 の代表画像" width="240" height="240" loading="lazy" />
             </div>
-            <div class="ct-product-body">
-              <p class="ct-product-eyebrow">猫のスタンプ</p>
+            <div>
+              <p class="ct-product-kind">猫のスタンプ</p>
               <h3>ミヌエット風もふもふ猫スタンプ v2</h3>
               <p class="ct-product-desc">
                 ミヌエットをモデルにした、もふもふ猫のやさしい癒しスタンプを LINE STORE で販売しています。
@@ -182,7 +189,7 @@
             </div>
           </article>
         </div>
-        <div class="ct-works-footer">
+        <div class="ct-page-end">
           <p>システム開発や運用改善、データ・AIの業務活用のご相談は、トップページのお問い合わせ欄からどうぞ。</p>
           <div class="ct-buttons">
             <a class="ct-button ct-button-primary" href="../#contact">お問い合わせ欄へ</a>
@@ -195,12 +202,19 @@
 
   <footer class="ct-footer">
     <div class="ct-container ct-footer-inner">
-      <span>© Catrare Tech</span>
-      <span class="ct-footer-links">
+      <a href="../" class="ct-brand">
+        <img src="../assets/favicon.png" alt="" width="30" height="30" />
+        <span class="ct-brand-text">
+          <span>カトレアテック</span>
+          <span>Catrare Tech</span>
+        </span>
+      </a>
+      <div class="ct-footer-links">
         <a href="../privacy/">プライバシーポリシー</a>
         <a href="../news/">お知らせ一覧</a>
         <a href="../devlog/">開発状況</a>
-      </span>
+      </div>
+      <span class="ct-footer-copy">© Catrare Tech</span>
     </div>
   </footer>
   <script src="../assets/home.js" defer></script>

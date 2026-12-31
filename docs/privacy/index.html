@@ -20,32 +20,51 @@
   <meta property="og:locale" content="ja_JP" />
   <meta name="twitter:card" content="summary_large_image" />
 
-  <link rel="stylesheet" href="../assets/style.css" />
+  <script src="../assets/home-init.js"></script>
+  <link rel="stylesheet" href="../assets/site.css?v=20261231" />
+  <link rel="stylesheet" href="../assets/style.css?v=20261231" />
   <link rel="icon" type="image/png" href="../assets/favicon.png" />
   <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png" />
 </head>
 
 <body>
-  <header>
-    <div class="container header-inner">
-      <a href="../" class="brand" aria-label="カトレアテック ホーム">
-        <img src="../assets/favicon.png" alt="カトレアテック ロゴ" />
-        <span class="brand-text">
+  <a class="ct-skip-link" href="#main">本文へ移動</a>
+
+  <header class="ct-header" id="top">
+    <div class="ct-container ct-header-inner">
+      <a href="../" class="ct-brand">
+        <img src="../assets/favicon.png" alt="" width="38" height="38" />
+        <span class="ct-brand-text">
           <span>カトレアテック</span>
           <span>Catrare Tech</span>
         </span>
       </a>
 
-      <nav>
-        <a href="../">トップへ戻る</a>
+      <button class="ct-nav-toggle" type="button" aria-controls="ct-nav" aria-expanded="false">
+        <span class="ct-nav-toggle-icon" aria-hidden="true"></span>
+        <span class="ct-visually-hidden">メニュー</span>
+      </button>
+
+      <nav class="ct-nav" id="ct-nav" aria-label="メイン">
+        <a href="../#services">サービス</a>
+        <a href="../#works">担当実績</a>
+        <a href="../#about">プロフィール</a>
+        <a href="../#products">プロダクト</a>
+        <a class="ct-nav-cta" href="../#contact">お問い合わせ</a>
       </nav>
     </div>
   </header>
 
-  <main>
+  <nav class="page-nav" aria-label="ページのメニュー">
+    <div class="container">
+      <a href="../">トップへ戻る</a>
+    </div>
+  </nav>
+
+  <main id="main">
     <section class="hero legal-hero">
       <div class="container">
-        <p class="eyebrow">Privacy Policy</p>
+        <p class="eyebrow" lang="en" aria-hidden="true">Privacy Policy</p>
         <h1>プライバシーポリシー</h1>
         <p class="lead">
           カトレアテック（以下「当方」）は、本サイト（catrare-tech.jp、以下「本サイト」）における
@@ -56,8 +75,24 @@
 
     <section class="legal-page">
       <div class="container legal-body">
+        <nav class="toc" aria-label="目次">
+          <p class="toc-title">目次</p>
+          <ul>
+            <li><a href="#section-1">1. 基本方針</a></li>
+            <li><a href="#section-2">2. 本サイトの閲覧に伴う情報処理（ホスティング事業者について）</a></li>
+            <li><a href="#section-3">3. 取得する情報と取得方法</a></li>
+            <li><a href="#section-4">4. 利用目的</a></li>
+            <li><a href="#section-5">5. 第三者提供・外部サービスの利用</a></li>
+            <li><a href="#section-6">6. 保有個人データに関する事項</a></li>
+            <li><a href="#section-7">7. 保管期間</a></li>
+            <li><a href="#section-8">8. 開示等の請求手続</a></li>
+            <li><a href="#section-9">9. 提供アプリのプライバシーポリシーについて</a></li>
+            <li><a href="#section-10">10. 本ポリシーの変更</a></li>
+            <li><a href="#section-11">11. お問い合わせ</a></li>
+          </ul>
+        </nav>
         <article>
-          <h2>1. 基本方針</h2>
+          <h2 id="section-1">1. 基本方針</h2>
           <p>
             本サイトはカトレアテックの事業紹介を目的とした静的なWebサイトです。
             当方自身はアクセス解析ツール・広告SDK・Cookieによる個人の識別や行動追跡を行っていません。
@@ -65,7 +100,7 @@
             なお、本サイトのホスティングに伴いホスティング事業者が処理する情報については、次節を参照してください。
           </p>
 
-          <h2>2. 本サイトの閲覧に伴う情報処理（ホスティング事業者について）</h2>
+          <h2 id="section-2">2. 本サイトの閲覧に伴う情報処理（ホスティング事業者について）</h2>
           <p>
             本サイトはGitHub, Inc.が提供するホスティングサービス「GitHub Pages」上で公開しています。
             お問い合わせフォームをご利用いただかず本サイトを閲覧のみされた場合であっても、ホスティング事業者であるGitHubが、セキュリティ確保等自らのサービス運営目的でIPアドレス等のアクセス情報を処理する場合があります。
@@ -74,27 +109,27 @@
             をご確認ください。
           </p>
 
-          <h2>3. 取得する情報と取得方法</h2>
+          <h2 id="section-3">3. 取得する情報と取得方法</h2>
           <p>
             本サイトの「お問い合わせ」からフォームを開くと、Google LLCが提供する外部サービス「Google フォーム」に遷移します。
             このフォームにご入力いただいた氏名・メールアドレス・お問い合わせ内容等の情報が、当方に送信されます。
             本サイト自体が入力内容を収集・保存することはありません。
           </p>
 
-          <h2>4. 利用目的</h2>
+          <h2 id="section-4">4. 利用目的</h2>
           <p>
             お預かりした情報は、お問い合わせへの回答および回答に必要な範囲でのご連絡のためにのみ利用します。
             目的外の利用は行いません。
           </p>
 
-          <h2>5. 第三者提供・外部サービスの利用</h2>
+          <h2 id="section-5">5. 第三者提供・外部サービスの利用</h2>
           <p>
             当方は、お預かりした情報を本ポリシーに定める目的の範囲を超えて第三者へ提供・販売することはありません。
             なお、お問い合わせフォームの運営にはGoogle フォームを利用しており、入力内容はGoogle LLCのサーバーを経由します。
             Google フォームにおける情報の取り扱いについては、Google社のプライバシーポリシーをご確認ください。
           </p>
 
-          <h2>6. 保有個人データに関する事項</h2>
+          <h2 id="section-6">6. 保有個人データに関する事項</h2>
           <p>
             当方は個人情報保護法上の個人情報取扱事業者として、保有個人データについて次のとおり公表します。
           </p>
@@ -105,12 +140,12 @@
             <li>安全管理措置: お問い合わせフォームの回答は、当方のみがアクセス可能なGoogleアカウントでアクセス制限したGoogle フォーム上で管理し、対応完了後は合理的な期間内に削除します</li>
           </ul>
 
-          <h2>7. 保管期間</h2>
+          <h2 id="section-7">7. 保管期間</h2>
           <p>
             お問い合わせ対応のために必要な期間を超えて、いただいた情報を保持しません。対応完了後、合理的な期間内に削除します。
           </p>
 
-          <h2>8. 開示等の請求手続</h2>
+          <h2 id="section-8">8. 開示等の請求手続</h2>
           <p>
             保有個人データについて、利用目的の通知、開示（第三者提供記録の開示を含む）、訂正・追加・削除、利用停止・消去、第三者提供の停止をご希望される場合は、次の手続でお申し出ください。
           </p>
@@ -121,18 +156,18 @@
             <li>回答方法: 申出内容を確認のうえ、フォームでご連絡いただいたメールアドレス宛に回答します。第三者提供記録の開示請求については、本ポリシー「5. 第三者提供・外部サービスの利用」に記載の範囲を超える提供記録は現時点で存在しないため、その旨を回答します</li>
           </ul>
 
-          <h2>9. 提供アプリのプライバシーポリシーについて</h2>
+          <h2 id="section-9">9. 提供アプリのプライバシーポリシーについて</h2>
           <p>
             カトレアテックが提供する各iOSアプリ等は、本サイトとは別に、アプリごとのプライバシーポリシーを定める場合があります。
             該当するアプリの個人情報の取り扱いについては、各アプリの紹介ページに掲載するプライバシーポリシーをご確認ください。
           </p>
 
-          <h2>10. 本ポリシーの変更</h2>
+          <h2 id="section-10">10. 本ポリシーの変更</h2>
           <p>
             本サイトの内容変更等に伴い、本ポリシーを変更することがあります。重要な変更を行う場合は、本ページの内容を更新してお知らせします。
           </p>
 
-          <h2>11. お問い合わせ</h2>
+          <h2 id="section-11">11. お問い合わせ</h2>
           <p>
             本ポリシーに関するお問い合わせは、以下のフォームよりご連絡ください。
           </p>
@@ -146,11 +181,23 @@
     </section>
   </main>
 
-  <footer>
-    <div class="container footer-inner">
-      <span>© Catrare Tech</span>
-      <span>System Development / Operation / Data / AI</span>
+  <footer class="ct-footer">
+    <div class="ct-container ct-footer-inner">
+      <a href="../" class="ct-brand">
+        <img src="../assets/favicon.png" alt="" width="30" height="30" />
+        <span class="ct-brand-text">
+          <span>カトレアテック</span>
+          <span>Catrare Tech</span>
+        </span>
+      </a>
+      <div class="ct-footer-links">
+        <a href="../privacy/">プライバシーポリシー</a>
+        <a href="../news/">お知らせ一覧</a>
+        <a href="../devlog/">開発状況</a>
+      </div>
+      <span class="ct-footer-copy">© Catrare Tech</span>
     </div>
   </footer>
+  <script src="../assets/home.js" defer></script>
 </body>
 </html>

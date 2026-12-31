@@ -21,7 +21,8 @@
   <meta name="twitter:card" content="summary_large_image" />
 
   <script src="assets/home-init.js"></script>
-  <link rel="stylesheet" href="assets/home.css" />
+  <link rel="stylesheet" href="assets/site.css?v=20261231" />
+  <link rel="stylesheet" href="assets/home.css?v=20261231" />
   <link rel="icon" type="image/png" href="assets/favicon.png" />
   <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
 </head>
@@ -32,7 +33,7 @@
   <header class="ct-header" id="top">
     <div class="ct-container ct-header-inner">
       <a href="#top" class="ct-brand">
-        <img src="assets/favicon.png" alt="" width="40" height="40" />
+        <img src="assets/favicon.png" alt="" width="38" height="38" />
         <span class="ct-brand-text">
           <span>カトレアテック</span>
           <span>Catrare Tech</span>
@@ -41,7 +42,7 @@
 
       <button class="ct-nav-toggle" type="button" aria-controls="ct-nav" aria-expanded="false">
         <span class="ct-nav-toggle-icon" aria-hidden="true"></span>
-        メニュー
+        <span class="ct-visually-hidden">メニュー</span>
       </button>
 
       <nav class="ct-nav" id="ct-nav" aria-label="メイン">
@@ -58,101 +59,131 @@
     <section class="ct-hero">
       <div class="ct-container ct-hero-grid">
         <div>
-          <h1>システム開発と運用を、<br />現場に合うかたちで。</h1>
-          <p class="ct-hero-lead">
-            カトレアテックは、業務システムの開発、既存システムの改善、データ・AIの業務活用を支援します。課題の整理から設計・実装・運用改善まで、実務に合わせて取り組みます。
-          </p>
-
-          <div class="ct-buttons">
+          <h1>システム開発と運用を、<br /><span class="ct-hero-mark">現場に合う</span>かたちで。</h1>
+          <p class="ct-hero-lead">カトレアテックは、業務システムの開発、既存システムの改善、データ・AIの業務活用を支援します。課題の整理から設計・実装・運用改善まで、実務に合わせて取り組みます。</p>
+          <div class="ct-hero-actions">
             <a class="ct-button ct-button-primary" href="#contact">開発・改善を相談する</a>
-            <a class="ct-button ct-button-secondary" href="#products">アプリ・プロダクトを見る</a>
+            <a class="ct-text-link" href="#products">アプリ・プロダクトを見る</a>
           </div>
         </div>
-
         <div>
-          <img class="ct-hero-logo" src="assets/logo.png" alt="カトレアテック / Catrare Tech ロゴ" width="1049" height="789" />
+          <img
+            class="ct-hero-image"
+            src="assets/illustrations/shonan-desk-1536.webp"
+            srcset="assets/illustrations/shonan-desk-800.webp 800w, assets/illustrations/shonan-desk-1536.webp 1536w"
+            sizes="(min-width: 1300px) 700px, (min-width: 768px) 55vw, 100vw"
+            alt=""
+            width="1536"
+            height="1024"
+            fetchpriority="high"
+          />
         </div>
       </div>
     </section>
 
     <section class="ct-section" id="services">
-      <div class="ct-container">
-        <div class="ct-section-header">
-          <h2>サービス</h2>
-          <p>新しい仕組みづくりから、今あるシステムの改善まで。状況を伺い、必要な対応を一緒に整理します。</p>
+      <div class="ct-container ct-split">
+        <div>
+          <div class="ct-heading">
+            <p class="ct-label" lang="en" aria-hidden="true">Services</p>
+            <h2>サービス</h2>
+          </div>
+          <p class="ct-heading-note">新しい仕組みづくりから、今あるシステムの改善まで。状況を伺い、必要な対応を一緒に整理します。</p>
         </div>
-
-        <ul class="ct-services">
-          <li>
-            <div class="ct-service-card">
-              <h3>システム開発</h3>
-              <p class="ct-service-ask">手作業を減らしたい。業務に合うツールを作りたい。</p>
-              <p class="ct-service-desc">
-                業務の流れや必要な機能を整理し、Webシステムや業務支援ツールを設計・開発します。使い始めた後の保守や改善も見据えて実装します。
-              </p>
-              <p class="ct-service-scope"><b>対応範囲</b>：要件整理 / 設計 / 実装 / テスト</p>
-            </div>
-          </li>
-          <li>
-            <div class="ct-service-card">
-              <h3>既存システムの改善</h3>
-              <p class="ct-service-ask">保守しにくい。運用負荷が高い。改修の進め方が分からない。</p>
-              <p class="ct-service-desc">
-                現在のシステムと運用を確認し、課題と優先順位を整理します。保守性や運用のしやすさを考慮しながら、必要な改修を進めます。
-              </p>
-              <p class="ct-service-scope"><b>対応範囲</b>：現状調査 / 課題整理 / 改善方針 / 改修</p>
-            </div>
-          </li>
-          <li>
-            <div class="ct-service-card">
-              <h3>データ・AIの業務活用</h3>
-              <p class="ct-service-ask">集計や確認作業を効率化したい。データを判断に使いたい。</p>
-              <p class="ct-service-desc">
-                ダッシュボードやAIを用いた業務支援ツールを、実際の作業に合わせて設計・開発します。技術の導入そのものではなく、日々の業務で使える形を重視します。
-              </p>
-              <p class="ct-service-scope"><b>対応範囲</b>：データ整理 / 可視化 / 業務支援ツール / 既存業務への組み込み</p>
-            </div>
-          </li>
-        </ul>
-
-        <p class="ct-services-note">支援内容・期間・対応時間は、状況とご希望を伺ったうえで個別に相談します。</p>
+        <div>
+          <ul class="ct-services">
+            <li>
+              <img src="assets/icons/development.svg" alt="" width="56" height="48" />
+              <div>
+                <h3>システム開発</h3>
+                <p class="ct-service-ask">手作業を減らしたい。業務に合うツールを作りたい。</p>
+                <p>業務の流れや必要な機能を整理し、Webシステムや業務支援ツールを設計・開発します。使い始めた後の保守や改善も見据えて実装します。</p>
+                <p class="ct-service-scope"><b>対応範囲</b>：要件整理 / 設計 / 実装 / テスト</p>
+              </div>
+            </li>
+            <li>
+              <img src="assets/icons/maintenance.svg" alt="" width="56" height="48" />
+              <div>
+                <h3>既存システムの改善</h3>
+                <p class="ct-service-ask">保守しにくい。運用負荷が高い。改修の進め方が分からない。</p>
+                <p>現在のシステムと運用を確認し、課題と優先順位を整理します。保守性や運用のしやすさを考慮しながら、必要な改修を進めます。</p>
+                <p class="ct-service-scope"><b>対応範囲</b>：現状調査 / 課題整理 / 改善方針 / 改修</p>
+              </div>
+            </li>
+            <li>
+              <img src="assets/icons/data-ai.svg" alt="" width="56" height="48" />
+              <div>
+                <h3>データ・AIの業務活用</h3>
+                <p class="ct-service-ask">集計や確認作業を効率化したい。データを判断に使いたい。</p>
+                <p>ダッシュボードやAIを用いた業務支援ツールを、実際の作業に合わせて設計・開発します。技術の導入そのものではなく、日々の業務で使える形を重視します。</p>
+                <p class="ct-service-scope"><b>対応範囲</b>：データ整理 / 可視化 / 業務支援ツール / 既存業務への組み込み</p>
+              </div>
+            </li>
+          </ul>
+          <p class="ct-services-note">支援内容・期間・対応時間は、状況とご希望を伺ったうえで個別に相談します。</p>
+        </div>
       </div>
     </section>
 
-    <section class="ct-section" id="works">
-      <div class="ct-container">
-        <div class="ct-section-header">
-          <h2>担当実績</h2>
-          <p>これまでに担当した開発・運用の一例をご紹介します。</p>
+    <section class="ct-section ct-section-flush ct-section-band" id="works">
+      <div class="ct-container ct-split">
+        <div>
+          <div class="ct-heading">
+            <p class="ct-label" lang="en" aria-hidden="true">Works</p>
+            <h2>担当実績</h2>
+          </div>
+          <p class="ct-heading-note">これまでに担当した開発・運用の一例をご紹介します。</p>
+          <p class="ct-heading-note">以下は、会社員時代に担当した業務の一部です。</p>
         </div>
-
-        <p class="ct-works-note">以下は、会社員時代に担当した業務の一部です。</p>
-
-        <ul class="ct-works-list">
-          <li><a href="works/#ai-tools">AIを活用した業務支援ツールの開発</a><span>2026年</span></li>
-          <li><a href="works/#system-data-planning">システム・データの構想策定支援</a><span>2026年</span></li>
-          <li><a href="works/#ad-data">広告データソリューションの開発</a><span>2025年〜2026年</span></li>
-          <li><a href="works/#live-streaming">ライブ動画配信基盤の再構築・運用</a><span>2019年〜2025年</span></li>
-        </ul>
-
-        <p class="ct-works-more"><a href="works/">担当実績の詳細を見る</a></p>
+        <div>
+          <ul class="ct-rows">
+            <li>
+              <a href="works/#ai-tools">
+                <span class="ct-row-date">2026年</span>
+                <span class="ct-row-title">AIを活用した業務支援ツールの開発</span>
+              </a>
+            </li>
+            <li>
+              <a href="works/#system-data-planning">
+                <span class="ct-row-date">2026年</span>
+                <span class="ct-row-title">システム・データの構想策定支援</span>
+              </a>
+            </li>
+            <li>
+              <a href="works/#ad-data">
+                <span class="ct-row-date">2025年〜2026年</span>
+                <span class="ct-row-title">広告データソリューションの開発</span>
+              </a>
+            </li>
+            <li>
+              <a href="works/#live-streaming">
+                <span class="ct-row-date">2019年〜2025年</span>
+                <span class="ct-row-title">ライブ動画配信基盤の再構築・運用</span>
+              </a>
+            </li>
+          </ul>
+          <a class="ct-text-link" href="works/">担当実績の詳細を見る</a>
+        </div>
       </div>
     </section>
 
-    <section class="ct-section" id="about">
-      <div class="ct-container">
-        <div class="ct-section-header">
-          <h2>プロフィール</h2>
+    <section class="ct-section ct-section-flush" id="about">
+      <div class="ct-container ct-split">
+        <div>
+          <div class="ct-heading">
+            <p class="ct-label" lang="en" aria-hidden="true">Profile</p>
+            <h2>プロフィール</h2>
+          </div>
         </div>
-
         <div class="ct-profile">
-          <img class="ct-profile-photo" src="assets/profile/shirono.webp" alt="城野 秀峰の写真" width="240" height="300" loading="lazy" />
+          <div class="ct-profile-head">
+            <h3 class="ct-profile-name">城野 秀峰</h3>
+            <p class="ct-profile-kana">しろの ひでみね</p>
+          </div>
+          <img class="ct-profile-photo" src="assets/profile/shirono.webp" alt="城野 秀峰の写真" width="480" height="600" loading="lazy" />
           <div class="ct-profile-body">
-            <p class="ct-profile-name"><ruby>城野<rt>しろの</rt></ruby> <ruby>秀峰<rt>ひでみね</rt></ruby></p>
             <p class="ct-profile-title">カトレアテック／個人事業主</p>
-            <p class="ct-profile-intro">
-              2000年からソフトウェアエンジニアとして約26年、インターネットサービスのシステム開発・運用に携わってきました。社内情報システムの開発と部門運営、大規模ライブ動画配信基盤の再構築を技術リード兼マネージャーとして担当したほか、広告データの分析基盤や、生成AIを活用した業務支援ツールの開発、システム・データの構想策定支援にも取り組んできました。現在はカトレアテックとして、課題の整理から設計・実装・運用改善まで、実務に根ざした技術支援を行っています。
-            </p>
+            <p class="ct-profile-intro">2000年からソフトウェアエンジニアとして約26年、インターネットサービスのシステム開発・運用に携わってきました。社内情報システムの開発と部門運営、大規模ライブ動画配信基盤の再構築を技術リード兼マネージャーとして担当したほか、広告データの分析基盤や、生成AIを活用した業務支援ツールの開発、システム・データの構想策定支援にも取り組んできました。現在はカトレアテックとして、課題の整理から設計・実装・運用改善まで、実務に根ざした技術支援を行っています。</p>
             <dl class="ct-profile-facts">
               <div>
                 <dt>得意分野</dt>
@@ -168,136 +199,142 @@
       </div>
     </section>
 
-    <section class="ct-section" id="products">
+    <section class="ct-section ct-products" id="products">
       <div class="ct-container">
-        <div class="ct-section-header">
-          <h2>自社プロダクト</h2>
-          <p>日々の業務や暮らしの中の課題から、自社プロダクトの開発にも取り組んでいます。</p>
+          <div class="ct-heading">
+            <p class="ct-label" lang="en" aria-hidden="true">Products</p>
+            <h2>自社プロダクト</h2>
+          </div>
+        <p class="ct-products-lead">日々の業務や暮らしの中の課題から、自社プロダクトの開発にも取り組んでいます。</p>
+        <div class="ct-product-groups">
+          <div class="ct-product-group ct-product-group-web">
+            <h3>Webアプリ</h3>
+            <ul class="ct-product-list">
+              <li>
+                <a class="ct-product-item" href="ledger/">
+                  <img class="ct-product-mark" src="assets/marks/ledger.svg" alt="" width="64" height="64" loading="lazy" />
+                  <span>
+                    <span class="ct-product-item-name">LEDGER（帳簿システム）</span>
+                    <span class="ct-product-item-kind">会計・帳簿管理ツール</span>
+                  </span>
+                </a>
+              </li>
+              <li>
+                <a class="ct-product-item" href="workbill/">
+                  <img class="ct-product-mark" src="assets/marks/workbill.svg" alt="" width="64" height="64" loading="lazy" />
+                  <span>
+                    <span class="ct-product-item-name">WORKBILL（稼働報告・請求書）</span>
+                    <span class="ct-product-item-kind">稼働報告・請求書作成ツール</span>
+                  </span>
+                </a>
+              </li>
+              <li>
+                <a class="ct-product-item" href="deduct/">
+                  <img class="ct-product-mark" src="assets/marks/deduct.svg" alt="" width="64" height="64" loading="lazy" />
+                  <span>
+                    <span class="ct-product-item-name">DEDUCT（確定申告準備）</span>
+                    <span class="ct-product-item-kind">確定申告準備ツール</span>
+                  </span>
+                </a>
+              </li>
+            </ul>
+          </div>
+          <div class="ct-product-group ct-product-group-ios">
+            <h3>iOSアプリ</h3>
+            <ul class="ct-product-list">
+              <li>
+                <a class="ct-product-item" href="ridemetrics/">
+                  <img src="ridemetrics/assets/app-icon.png" alt="" width="64" height="64" loading="lazy" />
+                  <span>
+                    <span class="ct-product-item-name">Ride Metrics</span>
+                    <span class="ct-product-item-kind">自転車ライド計測</span>
+                    <span class="ct-status-badge">App Storeで配信中</span>
+                  </span>
+                </a>
+              </li>
+              <li>
+                <a class="ct-product-item" href="nyanclimb/">
+                  <img src="nyanclimb/assets/app-icon.png" alt="" width="64" height="64" loading="lazy" />
+                  <span>
+                    <span class="ct-product-item-name">にゃんくらいむ</span>
+                    <span class="ct-product-item-kind">ジャンプアクションゲーム</span>
+                    <span class="ct-status-badge">App Storeで配信中</span>
+                  </span>
+                </a>
+              </li>
+            </ul>
+          </div>
+          <div class="ct-product-group ct-product-group-line">
+            <h3>LINEスタンプ</h3>
+            <ul class="ct-product-list">
+              <li>
+                <a class="ct-product-item" href="products/#line-sticker">
+                  <img class="ct-product-sticker" src="assets/products/line-sticker.png" alt="" width="64" height="64" loading="lazy" />
+                  <span>
+                    <span class="ct-product-item-name">ミヌエット風もふもふ猫スタンプ v2</span>
+                    <span class="ct-product-item-kind">猫のスタンプ</span>
+                  </span>
+                </a>
+              </li>
+            </ul>
+          </div>
         </div>
-
-        <h3 class="ct-products-category">Webアプリ</h3>
-        <ul class="ct-product-list">
-          <li>
-            <a class="ct-product-item" href="products/#ledger">
-              <span class="ct-product-thumb ct-product-mark"><img src="assets/marks/ledger.svg" alt="" width="28" height="28" /></span>
-              <span class="ct-product-item-text">
-                <span class="ct-product-item-name">LEDGER（帳簿システム）</span>
-                <span class="ct-product-item-kind">会計・帳簿管理ツール</span>
-              </span>
-            </a>
-          </li>
-          <li>
-            <a class="ct-product-item" href="products/#workbill">
-              <span class="ct-product-thumb ct-product-mark"><img src="assets/marks/workbill.svg" alt="" width="28" height="28" /></span>
-              <span class="ct-product-item-text">
-                <span class="ct-product-item-name">WORKBILL（稼働報告・請求書）</span>
-                <span class="ct-product-item-kind">稼働報告・請求書作成ツール</span>
-              </span>
-            </a>
-          </li>
-          <li>
-            <a class="ct-product-item" href="products/#deduct">
-              <span class="ct-product-thumb ct-product-mark"><img src="assets/marks/deduct.svg" alt="" width="28" height="28" /></span>
-              <span class="ct-product-item-text">
-                <span class="ct-product-item-name">DEDUCT（確定申告準備）</span>
-                <span class="ct-product-item-kind">確定申告準備ツール</span>
-              </span>
-            </a>
-          </li>
-        </ul>
-
-        <h3 class="ct-products-category">iOSアプリ</h3>
-        <ul class="ct-product-list">
-          <li>
-            <a class="ct-product-item" href="products/#ridemetrics">
-              <img class="ct-product-thumb" src="ridemetrics/assets/app-icon.png" alt="" width="48" height="48" loading="lazy" />
-              <span class="ct-product-item-text">
-                <span class="ct-product-item-name">Ride Metrics</span>
-                <span class="ct-product-item-kind">自転車ライド計測</span>
-                <span class="ct-status-badge">App Storeで配信中</span>
-              </span>
-            </a>
-          </li>
-          <li>
-            <a class="ct-product-item" href="products/#nyanclimb">
-              <img class="ct-product-thumb" src="nyanclimb/assets/app-icon.png" alt="" width="48" height="48" loading="lazy" />
-              <span class="ct-product-item-text">
-                <span class="ct-product-item-name">にゃんくらいむ</span>
-                <span class="ct-product-item-kind">ジャンプアクションゲーム</span>
-                <span class="ct-status-badge">App Storeで配信中</span>
-              </span>
-            </a>
-          </li>
-        </ul>
-
-        <h3 class="ct-products-category">LINEスタンプ</h3>
-        <ul class="ct-product-list">
-          <li>
-            <a class="ct-product-item" href="products/#line-sticker">
-              <img class="ct-product-thumb ct-product-thumb-sticker" src="assets/products/line-sticker.png" alt="" width="48" height="48" loading="lazy" />
-              <span class="ct-product-item-text">
-                <span class="ct-product-item-name">ミヌエット風もふもふ猫スタンプ v2</span>
-                <span class="ct-product-item-kind">猫のスタンプ</span>
-              </span>
-            </a>
-          </li>
-        </ul>
-
-        <p class="ct-products-more"><a href="products/">自社プロダクトをすべて見る</a></p>
-        <p class="ct-products-more"><a href="devlog/">毎月の開発状況を見る</a></p>
+        <div class="ct-links">
+          <a class="ct-text-link" href="products/">自社プロダクトをすべて見る</a>
+          <a class="ct-text-link" href="devlog/">毎月の開発状況を見る</a>
+        </div>
       </div>
     </section>
 
     <section class="ct-section" id="news" hidden>
-      <div class="ct-container">
-        <div class="ct-section-header">
-          <h2>お知らせ</h2>
+      <div class="ct-container ct-split">
+        <div>
+          <div class="ct-heading">
+            <p class="ct-label" lang="en" aria-hidden="true">News</p>
+            <h2>お知らせ</h2>
+          </div>
         </div>
-
-        <ul class="news-list" id="news-list"></ul>
-        <p class="news-more"><a href="news/">お知らせ一覧を見る</a></p>
+        <div>
+          <ul class="news-list" id="news-list"></ul>
+          <p class="news-more"><a class="ct-text-link" href="news/">お知らせ一覧を見る</a></p>
+        </div>
       </div>
     </section>
     <noscript><p class="news-noscript"><a href="news/">お知らせ一覧</a></p></noscript>
-    <script src="assets/news.js" defer></script>
+    <script src="assets/news.js?v=20261231" defer></script>
 
     <section class="ct-section ct-contact" id="contact">
       <div class="ct-container">
-        <div class="ct-section-header">
-          <h2>ご相談・お問い合わせ</h2>
-          <p class="ct-contact-lead">
-            システム開発や運用改善、データ・AIの業務活用について、お気軽にご相談ください。現在困っていることや、相談したい内容をお知らせください。要件が固まっていない段階でもご相談いただけます。
-          </p>
-        </div>
-
-        <h3>ご相談の流れ</h3>
-        <ol class="ct-contact-steps">
-          <li>
-            <b>お問い合わせ</b>
-            <p>フォームから、相談したい内容をお知らせください。</p>
-          </li>
-          <li>
-            <b>内容の確認・ヒアリング</b>
-            <p>現在の状況とご希望を確認します。</p>
-          </li>
-          <li>
-            <b>支援範囲と見積もりの提示</b>
-            <p>対応する内容や進め方を整理してご提示します。</p>
-          </li>
-          <li>
-            <b>合意後に開始</b>
-            <p>内容に合意したうえで、支援を開始します。</p>
-          </li>
-        </ol>
-
-        <div class="ct-contact-actions">
-          <div class="ct-buttons">
-            <a class="ct-button ct-button-primary" href="https://forms.gle/qboLYgkYVDfNm7Wd7" target="_blank" rel="noopener noreferrer">
-              お問い合わせフォームを開く
-            </a>
+        <div class="ct-contact-grid">
+          <div>
+            <div class="ct-heading">
+            <p class="ct-label" lang="en" aria-hidden="true">Contact</p>
+            <h2>ご相談・お問い合わせ</h2>
           </div>
-          <p class="ct-contact-newtab">Googleフォームが新しいタブで開きます。</p>
-          <p class="ct-contact-privacy">個人情報の取り扱いについては、<a href="privacy/">プライバシーポリシー</a>をご確認ください。</p>
+            <p class="ct-contact-lead">システム開発や運用改善、データ・AIの業務活用について、お気軽にご相談ください。現在困っていることや、相談したい内容をお知らせください。要件が固まっていない段階でもご相談いただけます。</p>
+            <h3>ご相談の流れ</h3>
+            <ol class="ct-contact-steps">
+              <li>
+                <b>お問い合わせ</b>
+                <p>フォームから、相談したい内容をお知らせください。</p>
+              </li>
+              <li>
+                <b>内容の確認・ヒアリング</b>
+                <p>現在の状況とご希望を確認します。</p>
+              </li>
+              <li>
+                <b>支援範囲と見積もりの提示</b>
+                <p>対応する内容や進め方を整理してご提示します。</p>
+              </li>
+              <li>
+                <b>合意後に開始</b>
+                <p>内容に合意したうえで、支援を開始します。</p>
+              </li>
+            </ol>
+            <a class="ct-button ct-button-primary" href="https://forms.gle/qboLYgkYVDfNm7Wd7" target="_blank" rel="noopener noreferrer">お問い合わせフォームを開く</a>
+            <p class="ct-contact-note">Googleフォームが新しいタブで開きます。<br />個人情報の取り扱いについては、<a href="privacy/">プライバシーポリシー</a>をご確認ください。</p>
+          </div>
+          <img class="ct-contact-image" src="assets/illustrations/cat-letter-960.webp" alt="" width="960" height="480" loading="lazy" />
         </div>
       </div>
     </section>
@@ -305,12 +342,19 @@
 
   <footer class="ct-footer">
     <div class="ct-container ct-footer-inner">
-      <span>© Catrare Tech</span>
-      <span class="ct-footer-links">
+      <a href="#top" class="ct-brand">
+        <img src="assets/favicon.png" alt="" width="30" height="30" />
+        <span class="ct-brand-text">
+          <span>カトレアテック</span>
+          <span>Catrare Tech</span>
+        </span>
+      </a>
+      <div class="ct-footer-links">
         <a href="privacy/">プライバシーポリシー</a>
         <a href="news/">お知らせ一覧</a>
         <a href="devlog/">開発状況</a>
-      </span>
+      </div>
+      <span class="ct-footer-copy">© Catrare Tech</span>
     </div>
   </footer>
   <script src="assets/home.js" defer></script>
