@@ -9,11 +9,10 @@
 
 .ct-hero h1 {
   margin: 0 0 20px;
-  /* 幅320pxでも「システム開発と運用を、」を1行に収める */
+  /* 幅320pxでも「システム開発と運用を、」を1行に収める。文字を拡大したときは折り返す（nowrap にすると絵に隠れる） */
   font-size: min(2rem, (100vw - 44px) / 11.05);
   line-height: 1.46;
   letter-spacing: 0;
-  white-space: nowrap;
 }
 
 .ct-hero-mark {
@@ -74,7 +73,8 @@
 
   .ct-hero h1 {
     margin-bottom: 28px;
-    font-size: clamp(1.75rem, 3.55vw, 3rem);
+    /* 上限は、左の列に「システム開発と運用を、」が1行で収まる大きさ */
+    font-size: clamp(1.75rem, 3.55vw, 2.8rem);
     line-height: 1.42;
   }
 
